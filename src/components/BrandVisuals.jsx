@@ -4,62 +4,62 @@ const BRAND_CONFIG = {
   "businessName": "JML ARQUICASA",
   "initial": "J",
   "schematicType": "structural-blueprint",
-  "strokeWidth": 1.5,
-  "surfaceBg": "#F6F6F4",
-  "canvasBg": "#F8F9FA",
-  "textPrimary": "#121417",
-  "textMuted": "#4E5459",
-  "textOnAccent": "#FFFFFF",
-  "borderHairline": "rgba(20, 22, 25, 0.11)",
-  "accentHex": "#808080",
-  "goldHex": "#D4AF37",
-  "cornerRadius": "2px",
-  "title": "De la Idea al Plano",
-  "subtitle": "Ingeniería de precisión en cada trazo",
+  "strokeWidth": 2,
+  "surfaceBg": "#141414",
+  "canvasBg": "#0A0A0A",
+  "textPrimary": "#FFFFFF",
+  "textMuted": "#8E8E8E",
+  "textOnAccent": "#0D0E11",
+  "borderHairline": "rgba(245, 243, 238, 0.12)",
+  "accentHex": "#D48C45",
+  "goldHex": "#A68966",
+  "cornerRadius": "0px",
+  "title": "De la Idea a la Estructura",
+  "subtitle": "Visualización técnica de procesos constructivos",
   "layers": [
     {
       "id": 0,
-      "label": "Diseño Arquitectónico y Planos",
+      "label": "Arquitectura y Construcción",
       "code": "01",
-      "headline": "Diseño Arquitectónico y Planos",
-      "detail": "Set completo de planos y permisos"
+      "headline": "Arquitectura y Construcción",
+      "detail": "Proyecto construido y supervisado bajo estándares de máxima calidad"
     },
     {
       "id": 1,
-      "label": "Construcción y Supervisión de Obras",
+      "label": "Diseño de Interiores y Acabados",
       "code": "02",
-      "headline": "Construcción y Supervisión de Obras",
-      "detail": "Obra terminada bajo estándares de calidad"
+      "headline": "Diseño de Interiores y Acabados",
+      "detail": "Espacio interior totalmente transformado y listo para operar"
     },
     {
       "id": 2,
-      "label": "Diseño de Interiores y Remodelación",
+      "label": "Promoción Inmobiliaria",
       "code": "03",
-      "headline": "Diseño de Interiores y Remodelación",
-      "detail": "Espacio interior completamente amueblado y equipado"
+      "headline": "Promoción Inmobiliaria",
+      "detail": "Inmueble residencial de alta plusvalía"
     },
     {
       "id": 3,
-      "label": "Promoción Inmobiliaria",
+      "label": "Mantenimiento y Arte Decorativo",
       "code": "04",
-      "headline": "Promoción Inmobiliaria",
-      "detail": "Inmueble escriturado y construido con estándar JML"
+      "headline": "Mantenimiento y Arte Decorativo",
+      "detail": "Edificación mantenida y espacios decorados con arte original"
     }
   ],
   "annotations": [
-    "Cálculo Estructural",
-    "Distribución Eléctrica",
-    "Optimización de Espacios",
-    "Detalle de Acabados"
+    "Cimentación y Estructura",
+    "Diseño de Interiores",
+    "Acabados de Lujo",
+    "Supervisión de Obra"
   ],
   "materials": [
     "Madera",
     "Estructuras metálicas",
     "Sheetrock",
-    "Concreto"
+    "Madera sintética"
   ],
   "locations": [
-    "27 de Febrero esq. Tiradentes (Plaza Merengue)",
+    "27 Febrero Con Tiradentes, Plaza Merengue",
     "Torre Analia",
     "Evaristo Morales"
   ]

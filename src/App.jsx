@@ -5,8 +5,8 @@ import { TechnicalSchematic, BespokeServiceIcon } from './components/BrandVisual
 const DATA = {
   "handle": "jmlarquicasa",
   "businessName": "JML ARQUICASA",
-  "legalOrFullTitle": "JML ARQUICASA SRL - Arquitectura y Construcción",
-  "tagline": "Empresa de Arquitectura y Construcción. Inmobiliaria. R.D. 🇩🇴",
+  "legalOrFullTitle": "JML ARQUICASA SRL - Arquitectura, Construcción e Inmobiliaria",
+  "tagline": "Empresa de Arquitectura y Construcción. Inmobiliaria en R.D.",
   "industry": "architecture-interiors",
   "followersEstimate": "1,763 seguidores",
   "hasWebsite": false,
@@ -20,7 +20,7 @@ const DATA = {
       },
       {
         "label": "Especialidades Declaradas",
-        "value": "Arquitectura, Construcción, Inmobiliaria, Arte + Decoración, Diseño, Supervisión",
+        "value": "Empresa de Arquitectura y Construcción, Inmobiliaria, Arte + Decoración, Diseño, Construcciones, Supervisión",
         "source": "instagram_bio / highlights"
       },
       {
@@ -30,12 +30,12 @@ const DATA = {
       },
       {
         "label": "Materiales o Detalles Técnicos Detectados",
-        "value": "Madera, estructuras metálicas, instalaciones eléctricas y sanitarias, sheetrock, plafones, arte en madera, cuadros abstractos",
+        "value": "Madera, estructuras metálicas, instalaciones eléctricas y sanitarias, plafones en sheetrock, pintura exterior, deck de madera sintética",
         "source": "instagram_captions / flyers OCR"
       }
     ],
     "detectedLocations": [
-      "27 de Febrero esq. Tiradentes (Plaza Merengue)",
+      "27 Febrero Con Tiradentes, Plaza Merengue",
       "Torre Analia",
       "Evaristo Morales",
       "Naco",
@@ -49,8 +49,8 @@ const DATA = {
       "Madera",
       "Estructuras metálicas",
       "Sheetrock",
-      "Concreto",
-      "Pintura exterior"
+      "Madera sintética",
+      "Concreto"
     ],
     "detectedProjectsFromCaptions": [
       "Consultorios Amerident Sucursal Lincoln",
@@ -60,22 +60,25 @@ const DATA = {
       "Templo Iglesia Bautista Fundamental Cristiana",
       "Centro Educativo Comunidad de Esperanza",
       "Apartamentos en Evaristo Morales",
-      "Ampliación Amerident clínica Naco",
+      "Amerident Clínica Naco",
       "Oficinas Administrativas Grupo Amerident Naco",
       "Sucursal Amerident Los Próceres",
-      "Local Rolling - Hummus Naco",
+      "Local Rolling-Hummus Naco",
       "Iglesia de Convertidos a Cristo",
-      "Salón Multiusos ICC",
-      "Rolling Galerías 360",
-      "Rolling Steaks and Burgers Galerías 360",
+      "Iglesia Bautista de los Molinos",
       "Torre IWA",
-      "Omi Store"
+      "Torre Analia",
+      "Omi Store",
+      "Auditorio IBC"
     ],
     "verifiedClaims": {
       "acceptedInsurers": [],
       "businessHours": "",
       "branches": [
-        "27 de Febrero con Tiradentes, Plaza Merengue, Santo Domingo"
+        "27 de Febrero esq. Tiradentes, Plaza Merengue",
+        "Sucursal Lincoln (Consultorios Amerident)",
+        "Sucursal Naco (Amerident / Rolling Hummus)",
+        "Sucursal Los Próceres (Amerident)"
       ],
       "teamMembers": [
         {
@@ -86,225 +89,243 @@ const DATA = {
       "carriedBrandsOrTech": [],
       "certificationsOrAwards": [],
       "pricingOrPlans": [
-        "Presupuesto sin costo para pintura de edificios",
-        "Cuadros abstractos a RD$7,500 unidad"
+        "Cuadros abstractos impresos en canvas y montados sobre bastidor: RD$7,500 unidad"
       ]
     },
     "missingFields": [
       "Dirección exacta de oficina principal",
       "Correo electrónico público",
-      "Horario de atención presencial"
+      "Horario de atención exacto"
     ],
-    "graphicFactsCount": 3,
+    "graphicFactsCount": 2,
     "acceptsInsurance": false,
     "acceptedInsurers": [],
     "clientLogos": []
   },
   "specialist": {
     "name": "Arq. Josué Mallén Lizardo",
-    "role": "Arquitectura, Construcción e Interiorismo",
-    "bioParagraph1": "JML ARQUICASA es una empresa de arquitectura, construcción e inmobiliaria en la República Dominicana liderada por el arquitecto Josué Mallén Lizardo. Con más de 15 años de experiencia en el sector de la construcción, la firma desarrolla proyectos residenciales, comerciales, corporativos, institucionales y religiosos con un enfoque de excelencia.",
-    "bioParagraph2": "Su oferta abarca desde el diseño arquitectónico y de interiores hasta la ejecución estructural, supervisión de obras, remodelaciones, pintura de edificios y la creación de elementos artísticos en madera y decoración personalizada para cada espacio.",
-    "quote": "Nuestra meta es hacer una arquitectura de excelencia que haga que tu inversión perdure en el tiempo."
+    "role": "Arquitecto y Director · JML ARQUICASA",
+    "bioParagraph1": "JML ARQUICASA es una empresa de arquitectura, construcción e inmobiliaria en la República Dominicana con más de 15 años de experiencia en el sector. Desarrollan proyectos institucionales, comerciales, corporativos y residenciales de alta calidad, abarcando desde el diseño conceptual hasta la ejecución y supervisión de obra.",
+    "bioParagraph2": "Su portafolio incluye la construcción de templos, centros educativos, espacios comerciales, clínicas, oficinas corporativas y torres residenciales. Asimismo, integran soluciones especializadas de diseño interior, revestimientos en madera, plafones y arte decorativo personalizado.",
+    "quote": "Todo lo puedo en Cristo que me fortalece. Nuestra meta es hacer una arquitectura de excelencia que haga que tu inversión perdure en el tiempo."
   },
   "stats": [
     {
-      "num": "+15 años",
-      "label": "de experiencia en construcción"
+      "num": "+15",
+      "label": "Años de experiencia"
     },
     {
       "num": "181+",
-      "label": "proyectos y publicaciones en portafolio"
-    },
-    {
-      "num": "100%",
-      "label": "compromiso con la calidad y supervisión"
+      "label": "Proyectos y publicaciones"
     }
   ],
   "contact": {
     "whatsappNumber": "8093890799",
     "whatsappPrefill": "Hola, vi el portafolio web de JML ARQUICASA y me gustaría conversar sobre un proyecto.",
     "phoneDisplay": "809-389-0799",
-    "address": "27 de Febrero con Tiradentes, Plaza Merengue, Santo Domingo",
-    "addressFull": "27 de Febrero con Tiradentes, Plaza Merengue, Santo Domingo",
-    "sector": "Naco / 27 de Febrero",
+    "address": "Santo Domingo, República Dominicana",
+    "addressFull": "Santo Domingo, República Dominicana",
+    "sector": "Distrito Nacional",
     "email": "",
     "instagramUrl": "https://www.instagram.com/jmlarquicasa/",
     "hours": ""
   },
   "hero": {
-    "kicker": "Arquitectura · Construcción · Inmobiliaria",
-    "headlinePart1": "Arquitectura de excelencia que",
-    "headlineAccent": "perdura en el tiempo",
-    "subtitle": "Empresa especializada en diseño arquitectónico, construcción, supervisión de obras y diseño de interiores en la República Dominicana.",
-    "primaryCta": "Solicitar cotización",
+    "kicker": "ARQUITECTURA Y CONSTRUCCIÓN · INMOBILIARIA",
+    "headlinePart1": "Arquitectura de excelencia",
+    "headlineAccent": "que perdura",
+    "subtitle": "Empresa especializada en diseño, construcción, supervisión de obras y desarrollo inmobiliario en la República Dominicana con más de 15 años de experiencia.",
+    "primaryCta": "Llámanos 809-389-0799",
     "heroSlides": [
-      "./media/post_3.jpg",
-      "./media/post_4.jpg",
       "./media/post_6.jpg",
-      "./media/post_9.jpg"
+      "./media/post_9.jpg",
+      "./media/post_12.jpg",
+      "./media/post_14.jpg"
     ]
   },
   "manifesto": {
-    "kicker": "filosofía de diseño",
-    "quotePart1": "Diseñamos espacios con propósito y visión donde",
-    "quoteItalic": "cada inversión perdura",
-    "body": "Abordamos cada obra integrando la ingeniería estructural, la funcionalidad arquitectónica y el detalle estético para transformar espacios residenciales, comerciales e institucionales.",
+    "kicker": "filosofía de trabajo",
+    "quotePart1": "Diseñamos espacios con propósito",
+    "quoteItalic": "y solidez",
+    "body": "Cada proyecto es abordado con rigor técnico y sensibilidad estética, garantizando que cada inversión perdure a través de los años con los más altos estándares de construcción.",
     "ctaText": "Explorar servicios",
-    "ctaServiceSlug": "diseno-arquitectonico-planos",
-    "photo": "/clients/jmlarquicasa/raw/post_4.jpg"
+    "ctaServiceSlug": "arquitectura-y-construccion",
+    "photo": "/clients/jmlarquicasa/raw/post_6.jpg"
   },
   "dataSheet": {
     "projectName": "JML ARQUICASA SRL",
-    "location": "Santo Domingo y distintas zonas del país, R.D.",
-    "area": "Residencial, Comercial, Institucional y Corporativo",
-    "typology": "Diseño, Construcción, Interiores y Supervisión",
-    "scope": "Arquitectura, Construcción, Inmobiliaria y Arte Decorativo",
-    "materials": "Madera, estructuras metálicas, sheetrock y acabados contemporáneos"
+    "location": "Santo Domingo y distintas zonas de República Dominicana",
+    "area": "Residencial, Comercial, Corporativo e Institucional",
+    "typology": "Arquitectura, Construcción, Diseño Interior e Inmobiliaria",
+    "scope": "Diseño, Planos, Presupuesto, Construcción y Supervisión",
+    "materials": "Concreto, Estructuras Metálicas, Madera, Sheetrock, Acabados Arquitectónicos"
   },
   "services": [
     {
-      "slug": "diseno-arquitectonico-planos",
+      "slug": "arquitectura-y-construccion",
       "number": "01",
-      "title": "Diseño Arquitectónico y Planos",
-      "kicker": "proyección y planificación",
-      "heroTitlePart1": "DISEÑO ARQUITECTÓNICO Y",
-      "heroTitleItalic": "planos detallados",
-      "patientQuote": "Necesito desarrollar los planos de mi proyecto con rigor técnico y visión espacial.",
-      "description": "Elaboración integral de proyectos arquitectónicos con un manejo preciso de la volumetría, la distribución espacial y la estética contemporánea.",
+      "title": "Arquitectura y Construcción",
+      "kicker": "diseño y ejecución de obras",
+      "heroTitlePart1": "ARQUITECTURA Y",
+      "heroTitleItalic": "construcción",
+      "patientQuote": "Necesito desarrollar un proyecto comercial, institucional o residencial desde los planos hasta su entrega final.",
+      "description": "Servicio integral de desarrollo arquitectónico, elaboración de planos (arquitectónicos, estructurales, eléctricos y sanitarios), presupuestos detallados y ejecución de obras civiles con supervisión profesional.",
       "challengeTitle": "El rigor en",
-      "challengeItalic": "la planificación",
-      "challengeParagraph1": "Cada proyecto parte de un análisis detallado de las necesidades del cliente y las normativas vigentes.",
-      "challengeParagraph2": "Garantizamos una planimetría completa para una ejecución de obra sin contratiempos.",
-      "features": [
-        {
-          "title": "Planos Arquitectónicos",
-          "desc": "Distribución optimizada y diseño de fachadas."
-        },
-        {
-          "title": "Planos Estructurales y Eléctricos",
-          "desc": "Cálculo estructural e instalaciones sanitarias y eléctricas."
-        },
-        {
-          "title": "Perspectivas y 3D",
-          "desc": "Visualización fotorrealista previa a la construcción."
-        }
-      ],
-      "deliverable": "Set completo de planos y permisos",
-      "imageCategory": "diseno-arquitectonico",
-      "photos": [
-        "./media/post_4.jpg"
-      ]
-    },
-    {
-      "slug": "construccion-supervision-obras",
-      "number": "02",
-      "title": "Construcción y Supervisión de Obras",
-      "kicker": "ejecución profesional",
-      "heroTitlePart1": "CONSTRUCCIÓN Y",
-      "heroTitleItalic": "supervisión experta",
-      "patientQuote": "Busco una constructora con experiencia para levantar mi edificio o local comercial.",
-      "description": "Ejecución de obras civiles residenciales, comerciales e institucionales con rigurosa supervisión en cada etapa constructiva.",
-      "challengeTitle": "Control total de",
       "challengeItalic": "la ejecución",
-      "challengeParagraph1": "Supervisamos directamente cada fase desde los cimientos hasta los acabados finales.",
-      "challengeParagraph2": "Más de 15 años de experiencia avalan nuestra capacidad de entrega en tiempo y forma.",
+      "challengeParagraph1": "Garantizamos que cada etapa constructiva cumpla con las normativas técnicas y estructurales necesarias para asegurar la durabilidad y funcionalidad de la edificación.",
+      "challengeParagraph2": "Desde naves y edificios multiusos hasta templos y centros educativos, coordinamos cada gremio con precisión y compromiso.",
       "features": [
         {
-          "title": "Edificios y Torres",
-          "desc": "Construcción de estructuras de hormigón y metálicas."
+          "title": "Planos y Presupuestos",
+          "desc": "Elaboración completa de planos arquitectónicos, estructurales, eléctricos y sanitarios con presupuestos transparentes."
         },
         {
-          "title": "Proyectos Institucionales",
-          "desc": "Centros educativos, templos y salones multiusos."
+          "title": "Supervisión de Obra",
+          "desc": "Control riguroso en campo para asegurar la calidad de los materiales y el cumplimiento de cronogramas."
         },
         {
-          "title": "Mantenimiento y Pintura",
-          "desc": "Pintura exterior de torres y edificios con equipos especializados."
+          "title": "Estructuras y Acabados",
+          "desc": "Ejecución de estructuras metálicas, techos aligerados, muros de contención y obra gris."
         }
       ],
-      "deliverable": "Obra terminada bajo estándares de calidad",
-      "imageCategory": "construccion-supervision",
+      "deliverable": "Proyecto construido y supervisado bajo estándares de máxima calidad",
+      "imageCategory": "arquitectura-y-construccion",
       "photos": [
-        "./media/post_13.jpg"
+        "./media/post_28.jpg",
+        "./media/post_29.jpg"
       ]
     },
     {
-      "slug": "diseno-interiores-remodelacion",
-      "number": "03",
-      "title": "Diseño de Interiores y Remodelación",
-      "kicker": "espacios con identidad",
+      "slug": "diseno-interiores-y-acabados",
+      "number": "02",
+      "title": "Diseño de Interiores y Acabados",
+      "kicker": "espacios comerciales y residenciales",
       "heroTitlePart1": "DISEÑO DE INTERIORES Y",
-      "heroTitleItalic": "remodelación",
-      "patientQuote": "Quiero transformar el interior de mi residencia, clínica u oficina corporativa.",
-      "description": "Transformación de espacios comerciales, consultorios, oficinas y áreas residenciales con soluciones en madera, iluminación y mobiliario a medida.",
-      "challengeTitle": "Ambientes que",
-      "challengeItalic": "inspiran",
-      "challengeParagraph1": "Optimizamos la circulación y la atmósfera visual de cada ambiente corporativo o residencial.",
-      "challengeParagraph2": "Uso de detalles en madera, plafones en sheetrock e iluminación indirecta.",
+      "heroTitleItalic": "acabados",
+      "patientQuote": "Busco transformar el ambiente interior de mi clínica, local comercial, restaurante o residencia.",
+      "description": "Transformación de espacios comerciales, consultorios, oficinas y residencias mediante conceptos modernos de diseño interior, plafones en sheetrock, iluminación especializada y revestimientos de madera.",
+      "challengeTitle": "Estética y",
+      "challengeItalic": "funcionalidad",
+      "challengeParagraph1": "Optimizamos la distribución y la experiencia del usuario en cada ambiente corporativo, clínico o comercial.",
+      "challengeParagraph2": "Incorporamos detalles en madera, murales decorativos y sistemas lumínicos que reflejan la identidad de cada marca.",
       "features": [
         {
-          "title": "Locales Comerciales y Clínicas",
-          "desc": "Diseño interior para marcas, restaurantes y centros de salud."
+          "title": "Diseño Comercial y Clínico",
+          "desc": "Ambientación y remodelación de sucursales, consultorios y locales comerciales."
         },
         {
-          "title": "Trabajos en Madera y Sheetrock",
-          "desc": "Revestimiento de paredes, plafones y mobiliario decorativo."
+          "title": "Plafones y Cielos Rasos",
+          "desc": "Ejecución de trabajos en sheetrock e iluminación indirecta."
         },
         {
-          "title": "Arte Decorativo",
-          "desc": "Cuadros abstractos y piezas de arte creadas por el Arq. Josué Mallén."
+          "title": "Revestimientos en Madera",
+          "desc": "Paredes decorativas, paneles acústicos y detalles arquitectónicos a la medida."
         }
       ],
-      "deliverable": "Espacio interior completamente amueblado y equipado",
+      "deliverable": "Espacio interior totalmente transformado y listo para operar",
       "imageCategory": "diseno-interiores",
       "photos": [
         "./media/post_3.jpg",
         "./media/post_4.jpg",
-        "./media/post_6.jpg",
-        "./media/post_9.jpg"
+        "./media/post_11.jpg",
+        "./media/post_12.jpg"
       ]
     },
     {
-      "slug": "promocion-inmobiliaria",
-      "number": "04",
+      "slug": "inmobiliaria-y-desarrollo",
+      "number": "03",
       "title": "Promoción Inmobiliaria",
-      "kicker": "inversión segura",
-      "heroTitlePart1": "PROYECTOS INMOBILIARIOS DE",
-      "heroTitleItalic": "alta rentabilidad",
-      "patientQuote": "Deseo invertir en apartamentos con ubicación estratégica y excelente diseño.",
-      "description": "Desarrollo y comercialización de proyectos inmobiliarios residenciales en zonas de alta valorización como Evaristo Morales.",
-      "challengeTitle": "Invierte en",
-      "challengeItalic": "el lugar correcto",
-      "challengeParagraph1": "Seleccionamos ubicaciones privilegiadas para garantizar que tu inversión perdure y genere valor.",
-      "challengeParagraph2": "Residencias diseñadas bajo estrictos parámetros de confort y modernidad.",
+      "kicker": "inversiones inmobiliarias seguras",
+      "heroTitlePart1": "PROMOTORA E",
+      "heroTitleItalic": "inmobiliaria",
+      "patientQuote": "Quiero invertir en un apartamento con excelente ubicación y respaldo constructivo.",
+      "description": "Desarrollo y comercialización de proyectos residenciales exclusivos en sectores privilegiados como Evaristo Morales, garantizando una arquitectura que perdura en el tiempo.",
+      "challengeTitle": "Inversión con",
+      "challengeItalic": "respaldo",
+      "challengeParagraph1": "Proyectos concebidos bajo los más altos estándares de diseño residencial, ideales para habitar o invertir con seguridad.",
+      "challengeParagraph2": "Acompañamiento profesional en todo el proceso de selección y adquisición de inmuebles.",
       "features": [
         {
-          "title": "Apartamentos en Evaristo Morales",
-          "desc": "Unidades de 1, 2 y 3 habitaciones con entrega programada."
+          "title": "Ubicaciones Exclusivas",
+          "desc": "Proyectos en zonas de alta valorización como Evaristo Morales."
         },
         {
-          "title": "Asesoría de Inversión",
-          "desc": "Acompañamiento en todo el proceso de adquisición."
+          "title": "Tipologías Variadas",
+          "desc": "Apartamentos de 1, 2 y 3 habitaciones con distribuciones funcionales."
+        },
+        {
+          "title": "Respaldo y Experiencia",
+          "desc": "Construcción y supervisión directa por la firma."
         }
       ],
-      "deliverable": "Inmueble escriturado y construido con estándar JML",
+      "deliverable": "Inmueble residencial de alta plusvalía",
       "imageCategory": "inmobiliaria",
       "photos": [
+        "./media/post_32.jpg",
         "./media/post_33.jpg"
+      ]
+    },
+    {
+      "slug": "mantenimiento-y-arte",
+      "number": "04",
+      "title": "Mantenimiento y Arte Decorativo",
+      "kicker": "pintura, terrazas y cuadros",
+      "heroTitlePart1": "MANTENIMIENTO Y",
+      "heroTitleItalic": "arte decorativo",
+      "patientQuote": "Necesito mantenimiento para mi edificio, techado de terraza o cuadros personalizados.",
+      "description": "Servicios especializados de pintura exterior de torres y edificios, techos aligerados para terrazas, instalación de jacuzzis con deck de madera sintética y cuadros abstractos personalizados.",
+      "challengeTitle": "Detalles que",
+      "challengeItalic": "marcan la diferencia",
+      "challengeParagraph1": "Mantenimiento preventivo y correctivo para edificaciones, garantizando una imagen impecable.",
+      "challengeParagraph2": "Creación de piezas artísticas y elementos decorativos adaptados a cada espacio.",
+      "features": [
+        {
+          "title": "Pintura de Edificios",
+          "desc": "Mantenimiento y pintura exterior para torres y edificios residenciales o comerciales."
+        },
+        {
+          "title": "Terrazas y Patios",
+          "desc": "Construcción de techos aligerados, instalación de jacuzzis y decks de madera sintética."
+        },
+        {
+          "title": "Arte y Decoración",
+          "desc": "Cuadros abstractos y murales diseñados por el Arq. Josué Mallén Lizardo."
+        }
+      ],
+      "deliverable": "Edificación mantenida y espacios decorados con arte original",
+      "imageCategory": "mantenimiento",
+      "photos": [
+        "./media/post_7.jpg",
+        "./media/post_14.jpg",
+        "./media/post_15.jpg",
+        "./media/post_16.jpg"
       ]
     }
   ],
   "cases": [
     {
       "code": "CASO 01",
+      "title": "Centro Educativo Comunitario",
+      "titleItalic": "Santo Domingo Norte",
+      "category": "Arquitectura Institucional",
+      "location": "Santo Domingo Norte",
+      "challenge": "Diseño y construcción de primera etapa de centro educativo comunitario con espacios funcionales y áreas verdes.",
+      "solution": "Volumetría moderna con ventanales de altura completa, columnas cilíndricas y espacios integrados para el aprendizaje.",
+      "time": "Obra Ejecutada",
+      "photos": [
+        "./media/post_28.jpg",
+        "./media/post_29.jpg"
+      ]
+    },
+    {
+      "code": "CASO 02",
       "title": "Consultorios Amerident",
       "titleItalic": "Sucursal Lincoln",
-      "category": "Comercial y Corporativo",
-      "location": "Sucursal Lincoln, Santo Domingo",
-      "challenge": "Creación de un nuevo concepto de atención al cliente y diseño interior para consultorios odontológicos.",
-      "solution": "Diseño interior corporativo con líneas limpias, iluminación integrada y áreas de recepción optimizadas.",
-      "time": "Obra Ejecutada",
+      "category": "Comercial & Corporativo",
+      "location": "Lincoln",
+      "challenge": "Nuevo concepto de atención al cliente y diseño interior para clínica especializada.",
+      "solution": "Diseño interior contemporáneo con estaciones de atención funcionales, iluminación lineal y acabados en madera.",
+      "time": "Obra Finalizada",
       "photos": [
         "./media/post_3.jpg",
         "./media/post_25.jpg",
@@ -313,97 +334,90 @@ const DATA = {
       ]
     },
     {
-      "code": "CASO 02",
-      "title": "Edificio Multiusos - Proyecto Villa Esperanza",
-      "titleItalic": "Villa Mella",
-      "category": "Construcción y Supervisión",
-      "location": "Villa Mella, Santo Domingo Norte",
-      "challenge": "Diseño y levantamiento de estructura metálica y techado para salón multiusos y edificio comunal.",
-      "solution": "Construcción de estructura metálica de gran formato con cubiertas especializadas y espacios diáfanos.",
-      "time": "Obra Ejecutada",
-      "photos": [
-        "./media/post_1.jpg",
-        "./media/post_10.jpg",
-        "./media/post_26.jpg"
-      ]
-    },
-    {
       "code": "CASO 03",
-      "title": "Local Rolling - Hummus",
+      "title": "Restaurante Rolling - Hummus",
       "titleItalic": "Naco",
-      "category": "Comercial y Gastronómico",
-      "location": "Naco, Santo Domingo",
-      "challenge": "Diseño y construcción de local comercial para cadena gastronómica con acabados en madera.",
-      "solution": "Ejecución integral de arquitectura comercial, barras, revestimientos murales e iluminación ambiental.",
-      "time": "Obra Ejecutada",
+      "category": "Comercial y Gastronomía",
+      "location": "Naco",
+      "challenge": "Diseño y construcción de espacio comercial con identidad visual propia y ambiente acogedor.",
+      "solution": "Instalación de techos de listones de madera, iluminación colgante, vegetación decorativa y mobiliario integrado.",
+      "time": "Obra Finalizada",
       "photos": [
-        "./media/post_4.jpg",
-        "./media/post_36.jpg"
+        "./media/post_36.jpg",
+        "./media/post_4.jpg"
       ]
     },
     {
       "code": "CASO 04",
-      "title": "Apartamentos en Evaristo Morales",
-      "titleItalic": "Evaristo Morales",
+      "title": "Torre Analia",
+      "titleItalic": "Terraza Penthouse",
       "category": "Arquitectura Residencial",
-      "location": "Evaristo Morales, Santo Domingo",
-      "challenge": "Desarrollo inmobiliario de apartamentos de 1, 2 y 3 habitaciones.",
-      "solution": "Proyecto residencial contemporáneo con distribuciones funcionales y acabados de alta gama.",
-      "time": "Entrega Octubre 2026",
+      "location": "Torre Analia",
+      "challenge": "Diseño y construcción de techo aligerado para terraza de penthouse.",
+      "solution": "Estructura armónica con columnas de concreto, paredes revestidas en listones de madera vertical y comedor exterior.",
+      "time": "Obra Finalizada",
       "photos": [
-        "./media/post_33.jpg"
+        "./media/post_16.jpg",
+        "./media/post_17.jpg"
       ]
     }
   ],
   "process": [
     {
       "step": "01",
-      "title": "Consulta y Planificación",
-      "desc": "Escuchamos tus requerimientos, analizamos el espacio o terreno y definimos el alcance y presupuesto sin costo."
+      "title": "Planificación y Planos",
+      "desc": "Levantamiento de requerimientos, diseño conceptual y elaboración de planos arquitectónicos, estructurales e instalaciones."
     },
     {
       "step": "02",
-      "title": "Diseño y Presupuesto",
-      "desc": "Elaboramos los planos arquitectónicos, estructurales, eléctricos y las perspectivas 3D junto con la cotización detallada."
+      "title": "Presupuesto y Programación",
+      "desc": "Presentación de presupuesto detallado y cronograma transparente para la ejecución de la obra."
     },
     {
       "step": "03",
-      "title": "Construcción y Ejecución",
-      "desc": "Llevamos a cabo la obra civil, remodelación o diseño interior con supervisión profesional directa hasta la entrega final."
+      "title": "Construcción y Supervisión",
+      "desc": "Ejecución de obra civil, acabados e interiores bajo rigurosa supervisión profesional hasta la entrega final."
     }
   ],
   "testimonials": [],
   "faqs": [
     {
       "q": "¿Qué servicios ofrece JML ARQUICASA?",
-      "a": "Ofrecemos servicios de diseño arquitectónico, elaboración de planos (estructurales, eléctricos, sanitarios), construcción y supervisión de obras, diseño de interiores, remodelaciones, pintura de edificios y promoción inmobiliaria."
-    },
-    {
-      "q": "¿En qué zonas de la República Dominicana operan?",
-      "a": "Desarrollamos proyectos en el Distrito Nacional y la provincia de Santo Domingo, incluyendo sectores como Naco, Evaristo Morales, Los Próceres, Villa Mella, Santo Domingo Norte y Santo Domingo Este."
+      "a": "Ofrecemos servicios de arquitectura, construcción, diseño de interiores, supervisión de obras, desarrollo inmobiliario, mantenimiento de edificaciones y arte decorativo."
     },
     {
       "q": "¿Cómo puedo solicitar un presupuesto para mi proyecto?",
-      "a": "Puedes comunicarte directamente al teléfono o WhatsApp 809-389-0799 para coordinar una evaluación y recibir un presupuesto sin costo."
+      "a": "Puede comunicarse directamente con nosotros a través del teléfono o WhatsApp al 809-389-0799 para coordinar una evaluación sin costo."
+    },
+    {
+      "q": "¿Realizan proyectos comerciales e institucionales?",
+      "a": "Sí, contamos con amplia experiencia en el diseño y construcción de centros educativos, templos, clínicas, oficinas corporativas y locales comerciales."
     }
   ],
-  "humanQuestions": [],
+  "humanQuestions": [
+    {
+      "id": "address",
+      "field": "contact.address",
+      "label": "Dirección o sector del estudio",
+      "question": "¿Deseas especificar una calle/torre exacta en el pie de página o mantener solo la ciudad/sectores?"
+    }
+  ],
   "brand": {
-    "aestheticName": "Monolith Precision & Light",
-    "visualDirection": "clean-precision",
-    "themeMode": "contrast-hybrid",
+    "aestheticName": "Monolith & Texture",
+    "visualDirection": "editorial-monolith",
+    "themeMode": "dark",
     "designConcept": {
-      "world": "Concrete textures, blueprint vellum, and the interplay of clinical white surfaces with warm architectural lighting.",
-      "character": "Structural, Luminous, Technical",
-      "theMoment": "A 'Blueprint-to-Reality' transition where technical CAD lines overlay high-resolution project photography on scroll.",
+      "world": "Raw concrete surfaces, warm oak panels, and high-contrast architectural shadows.",
+      "character": "Structural, Tactile, Dominican",
+      "theMoment": "A technical blueprint overlay that fades into a high-fidelity 3D render upon scroll.",
       "surfaceTreatment": "architectural",
-      "displayWeight": 500,
-      "restraint": "No rounded corners exceeding 4px to maintain architectural structural integrity."
+      "displayWeight": 400,
+      "restraint": "Strictly zero rounded corners on all structural containers and imagery."
     },
     "siteArchitecture": {
-      "businessModelArchetype": "Estudio de arquitectura y constructora",
-      "navigationStyle": "Architectural top-bar with a centered logo, minimalist links (Proyectos, Servicios, El Estudio), and a high-contrast 'Cotizar Obra' button.",
-      "heroComposition": "50/50 split: Left side features a dark background with the value proposition in white Montserrat; right side features a full-height vertical image of a flagship project (like Amerident or Evaristo Morales).",
+      "businessModelArchetype": "Estudio de arquitectura y constructora multi-sucursal",
+      "navigationStyle": "Minimalist top-bar with 'Arqui' and 'casa' color-split logic, featuring links to Portafolio, Servicios, El Estudio, and a 'Cotizar Proyecto' CTA in accent orange.",
+      "heroComposition": "Large-scale typographic headline 'ARQUITECTURA & CONSTRUCCIÓN' centered over a dark, moody video loop of the Torre Analia project, with high negative space.",
       "pages": [
         {
           "route": "#/",
@@ -439,54 +453,46 @@ const DATA = {
       "sections": [
         {
           "id": "hero",
-          "title": "Arquitectura y Construcción",
-          "contentFocus": "Propuesta de valor: Diseño, construcción y supervisión con rigor técnico en R.D.",
-          "layoutGeometry": "CSS Split-Screen Flexbox (50vw/50vw)",
+          "title": "Portada Monumental",
+          "contentFocus": "Propuesta de valor: Diseño, Construcción e Inmobiliaria en R.D.",
+          "layoutGeometry": "Full-height flex container with centered vertical typography and a bottom-aligned scroll indicator.",
           "surfaceTone": "primary",
           "surfaceVariant": "contrast"
         },
         {
           "id": "servicios-core",
-          "title": "Ejes de Ejecución",
-          "contentFocus": "Cuatro bloques técnicos: Diseño de Planos, Construcción, Interiores e Inmobiliaria.",
-          "layoutGeometry": "CSS Grid 2x2 with hover-expand effect on technical icons.",
+          "title": "Nuestras Disciplinas",
+          "contentFocus": "Cuatro pilares: Arquitectura, Interiores, Inmobiliaria y Mantenimiento.",
+          "layoutGeometry": "CSS Grid 2x2 with large numbers and hover-triggered architectural photography backgrounds.",
           "surfaceTone": "secondary",
           "surfaceVariant": "architectural"
         },
         {
-          "id": "portafolio-obras",
+          "id": "portafolio-destacado",
           "title": "Obras Recientes",
-          "contentFocus": "Casos reales: Consultorios Amerident, Edificio Villa Esperanza y locales comerciales.",
-          "layoutGeometry": "Asymmetric Mosaic Grid (70/30 and 30/70 alternating rows).",
-          "surfaceTone": "contrast",
+          "contentFocus": "Torre Analia, Amerident, Rolling Hummus.",
+          "layoutGeometry": "Asymmetric masonry grid with varying image heights to simulate a skyline silhouette.",
+          "surfaceTone": "primary",
           "surfaceVariant": "ambient"
         },
         {
-          "id": "modulo-tecnico",
-          "title": "Rigor en el Detalle",
-          "contentFocus": "Interactividad con planos técnicos y renders de supervisión.",
-          "layoutGeometry": "Full-width container with interactive hotspots for technical annotations.",
-          "surfaceTone": "primary",
-          "surfaceVariant": "mesh"
-        },
-        {
-          "id": "inmobiliaria",
-          "title": "Promoción Inmobiliaria",
-          "contentFocus": "Venta de apartamentos en zonas exclusivas como Evaristo Morales.",
-          "layoutGeometry": "Horizontal scroll gallery with property specs (m2, rooms, location).",
+          "id": "arte-decorativo",
+          "title": "Arte + Decoración",
+          "contentFocus": "Venta de cuadros abstractos en canvas (RD$7,500).",
+          "layoutGeometry": "Horizontal gallery with a focus on texture and material detail, using the accent wood tone.",
           "surfaceTone": "secondary",
           "surfaceVariant": "grain"
         },
         {
-          "id": "contacto-directo",
-          "title": "Inicie su Proyecto",
-          "contentFocus": "CTA para WhatsApp y ubicación en Plaza Merengue.",
-          "layoutGeometry": "Centered minimalist column with large typography.",
+          "id": "ubicaciones-rd",
+          "title": "Presencia Nacional",
+          "contentFocus": "Sucursales en 27 de Febrero, Lincoln, Naco y Los Próceres.",
+          "layoutGeometry": "Clean 4-column list with interactive maps that appear on hover.",
           "surfaceTone": "primary",
           "surfaceVariant": "contrast"
         }
       ],
-      "footerStyle": "Deep black footer with a repeating 'JML ARQUICASA' marquee, office hours, and direct link to the 27 de Febrero branch."
+      "footerStyle": "Monolithic black footer with the logo icon as a large background watermark, social links to Instagram/Facebook, and a direct WhatsApp contact button."
     },
     "pairingId": "montserrat-plusjakarta",
     "fontStyleClass": "geometric-sans",
@@ -498,7 +504,7 @@ const DATA = {
       "logoHasText": true,
       "logoLetterformClass": "geometric-sans",
       "feedTextClass": "geometric-sans",
-      "observedTraits": "The logo uses a customized geometric sans-serif with a distinctive lowercase 'q' that merges into the 'u'. The subtext and social posts use a clean, high-x-height geometric sans similar to Montserrat or Helvetica, often bold and italicized in graphics.",
+      "observedTraits": "The logo uses a geometric sans-serif with circular 'a' and 'q' counters, consistent stroke weight, and a modern architectural feel. The 'Arqui' is white and 'casa' is grey, creating a clear hierarchy.",
       "casingStyle": "mixed",
       "confidence": "high"
     },
@@ -506,78 +512,77 @@ const DATA = {
       "googleFontsUrls": [],
       "families": []
     },
-    "heroArchetype": "split-immersive-frame",
+    "heroArchetype": "typographic-monolith",
     "tokens": {
       "radius": {
-        "card": "2px",
+        "card": "0px",
         "media": "0px",
-        "button": "4px",
+        "button": "2px",
         "badge": "2px"
       },
       "button": {
-        "padding": "14px 30px",
-        "fontSize": "0.95rem",
+        "padding": "15px 32px",
+        "fontSize": "0.94rem",
         "fontWeight": "600",
-        "letterSpacing": "0.01em",
+        "letterSpacing": "0.04em",
         "minHeight": "48px",
-        "radius": "4px"
+        "radius": "2px"
       },
       "spacing": {
-        "sectionPyDesktop": "104px",
-        "sectionPyMobile": "64px"
+        "sectionPyDesktop": "120px",
+        "sectionPyMobile": "72px"
       }
     },
     "interactiveModule": {
       "needed": true,
       "type": "technical-schematic",
-      "reason": "To showcase the 'Planos Arquitectónicos y Estructurales' service mentioned in their real posts, allowing users to see the technical depth behind the finished construction."
+      "reason": "Essential for an architecture firm to demonstrate the transition from 'Planos' (blueprints) to 'Obra Final' (finished construction) as seen in their real posts."
     },
     "logoAnalysis": {
-      "dominantBgHex": "#F6F6F4",
-      "primaryMarkHex": "#808080",
-      "secondaryAccentHex": "#D4AF37",
+      "dominantBgHex": "#0A0A0A",
+      "primaryMarkHex": "#D48C45",
+      "secondaryAccentHex": "#A68966",
       "geometryStyle": "geometric-block",
-      "strokeWeight": "1.5px",
-      "cornerRadius": "2px",
-      "motifDescription": "A stylized building silhouette composed of three vertical blocks of varying heights with a 3D perspective effect, positioned above the 'uicasa' portion of the wordmark.",
+      "strokeWeight": "2px",
+      "cornerRadius": "0px",
+      "motifDescription": "Three stylized vertical monoliths representing buildings in isometric perspective, using white and grey to create depth, paired with a clean geometric sans-serif wordmark.",
       "iconDesignRule": "Trazos limpios fieles a la marca"
     },
     "palette": {
-      "themeMode": "contrast-hybrid",
-      "bgPrimary": "#F6F6F4",
-      "bgSecondary": "#F8F9FA",
-      "bgContrast": "#121417",
-      "bgWarm": "#F6F6F4",
-      "bgDark": "#121417",
-      "textPrimary": "#121417",
-      "textDark": "#121417",
-      "textMuted": "#4E5459",
-      "textLight": "#F6F7F8",
-      "textOnContrast": "#F6F7F8",
-      "accent": "#808080",
-      "accentHover": "#FFFFFF",
-      "accentSoft": "#27272A",
-      "goldAccent": "#D4AF37",
-      "borderHairline": "rgba(20, 22, 25, 0.11)"
+      "themeMode": "dark",
+      "bgPrimary": "#0A0A0A",
+      "bgSecondary": "#141414",
+      "bgContrast": "#FFFFFF",
+      "bgWarm": "#0A0A0A",
+      "bgDark": "#090A0B",
+      "textPrimary": "#FFFFFF",
+      "textDark": "#FFFFFF",
+      "textMuted": "#8E8E8E",
+      "textLight": "#F6F4EF",
+      "textOnContrast": "#000000",
+      "accent": "#D48C45",
+      "accentHover": "#E5A35F",
+      "accentSoft": "#2A1D12",
+      "goldAccent": "#A68966",
+      "borderHairline": "rgba(245, 243, 238, 0.12)"
     },
     "customVisualConcept": {
       "schematicType": "structural-blueprint",
-      "title": "De la Idea al Plano",
-      "subtitle": "Ingeniería de precisión en cada trazo",
+      "title": "De la Idea a la Estructura",
+      "subtitle": "Visualización técnica de procesos constructivos",
       "annotations": [
-        "Cálculo Estructural",
-        "Distribución Eléctrica",
-        "Optimización de Espacios",
-        "Detalle de Acabados"
+        "Cimentación y Estructura",
+        "Diseño de Interiores",
+        "Acabados de Lujo",
+        "Supervisión de Obra"
       ]
     },
     "sectionRhythm": [
-      "Arquitectura y Construcción (primary/contrast): CSS Split-Screen Flexbox (50vw/50vw)",
-      "Ejes de Ejecución (secondary/architectural): CSS Grid 2x2 with hover-expand effect on technical icons.",
-      "Obras Recientes (contrast/ambient): Asymmetric Mosaic Grid (70/30 and 30/70 alternating rows).",
-      "Rigor en el Detalle (primary/mesh): Full-width container with interactive hotspots for technical annotations.",
-      "Promoción Inmobiliaria (secondary/grain): Horizontal scroll gallery with property specs (m2, rooms, location).",
-      "Inicie su Proyecto (primary/contrast): Centered minimalist column with large typography."
+      "Portada Monumental (primary/contrast): Full-height flex container with centered vertical typography and a bottom-aligned scroll indicator.",
+      "Nuestras Disciplinas (secondary/architectural): CSS Grid 2x2 with large numbers and hover-triggered architectural photography backgrounds.",
+      "Obras Recientes (primary/ambient): Asymmetric masonry grid with varying image heights to simulate a skyline silhouette.",
+      "Arte + Decoración (secondary/grain): Horizontal gallery with a focus on texture and material detail, using the accent wood tone.",
+      "Presencia Nacional (primary/contrast): Clean 4-column list with interactive maps that appear on hover."
     ],
     "inspirationRefs": [
       "/inspiration/architecture-interiors/d1.webp",
@@ -585,7 +590,7 @@ const DATA = {
       "/inspiration/architecture-interiors/d3.webp"
     ]
   },
-  "templateId": "arch-auren",
+  "templateId": "arch-collison",
   "photoCatalog": [
     {
       "filename": "post_1.jpg",
@@ -597,7 +602,7 @@ const DATA = {
       "postCode": "DNmOQ_zPYOt",
       "slideIndex": 0,
       "caption": "Edificio Multiusos - Villa Esperanza por JML ARQUICASA - Arquitectura y Construcción.  Cel 809-389-0799. Agradecidos a Dios!",
-      "location": "",
+      "location": "Villa Esperanza",
       "realProjectName": "Edificio Multiusos - Villa Esperanza",
       "aestheticTier": "clinical_or_raw",
       "extractedFactsFromGraphic": "",
@@ -611,13 +616,13 @@ const DATA = {
       "beforeAfterRole": "none",
       "recommendedSlot": "result",
       "heroScore": 5,
-      "qualityReason": "Muestra un proceso constructivo en obra gris y estructura metálica, ideal para la sección de construcción pero no apto para portada.",
+      "qualityReason": "Muestra el proceso de construcción en obra gris con estructura metálica y andamios, útil para evidenciar la capacidad técnica pero no apto para portada.",
       "usableAs": [
         "result"
       ],
       "categorySlug": "construccion-supervision",
       "categoryLabel": "Construcción y Supervisión",
-      "subject": "Obreros trabajando en la estructura metálica y techado de un edificio en construcción.",
+      "subject": "Obreros trabajando en la estructura metálica y techado de un edificio en construcción con andamios.",
       "projectHint": "Edificio Multiusos - Villa Esperanza"
     },
     {
@@ -633,24 +638,24 @@ const DATA = {
       "location": "",
       "realProjectName": "",
       "aestheticTier": "off_topic",
-      "extractedFactsFromGraphic": "¿Aún no has pintado tu edificio este año? Teléfono de contacto: (809) 389-0799. Presupuesto sin costo.",
+      "extractedFactsFromGraphic": "Teléfono de contacto: (809) 389-0799 para presupuestos de pintura de edificios.",
       "isQuoteOrTextGraphic": true,
-      "hasBrandTypography": false,
+      "hasBrandTypography": true,
       "isConstructionOrRough": false,
       "isEventOrOffTopic": false,
       "isRawIntraoralOrSurgical": false,
-      "isCollage": true,
+      "isCollage": false,
       "hasWatermark": false,
       "beforeAfterRole": "single-split-collage",
       "recommendedSlot": "discard",
       "heroScore": 1,
-      "qualityReason": "Es un flyer promocional tipo collage dividido entre 'Ahora' y 'Después de pintar' con textos superpuestos.",
+      "qualityReason": "Es un gráfico publicitario con texto superpuesto de antes y después de pintar, no apto como fotografía limpia.",
       "usableAs": [
         "discard"
       ],
       "categorySlug": "grafico-texto",
       "categoryLabel": "Gráfico con Texto",
-      "subject": "Flyer publicitario comparativo de un edificio antes y después de pintar con texto publicitario.",
+      "subject": "Flyer publicitario de antes y después de pintar un edificio con texto promocional y teléfono.",
       "projectHint": ""
     },
     {
@@ -665,7 +670,7 @@ const DATA = {
       "caption": "Diseño Interior @jmlarquicasa Arq. Josué Mallén Lizardo. A Dios toda la Gloria ! Sucursal @ameridentrd Los Próceres",
       "location": "Los Próceres",
       "realProjectName": "Sucursal Amerident Los Próceres",
-      "aestheticTier": "campaign",
+      "aestheticTier": "catalog",
       "extractedFactsFromGraphic": "",
       "isQuoteOrTextGraphic": false,
       "hasBrandTypography": false,
@@ -675,17 +680,16 @@ const DATA = {
       "isCollage": false,
       "hasWatermark": false,
       "beforeAfterRole": "none",
-      "recommendedSlot": "hero",
-      "heroScore": 9,
-      "qualityReason": "Fotografía profesional de interiorismo comercial terminado con gran iluminación y limpieza visual.",
+      "recommendedSlot": "space",
+      "heroScore": 8,
+      "qualityReason": "Fotografía limpia y profesional de un espacio comercial terminado, con excelente iluminación y mobiliario.",
       "usableAs": [
-        "hero",
         "service",
         "project"
       ],
-      "categorySlug": "diseno-interiores",
-      "categoryLabel": "Diseño de Interiores",
-      "subject": "Vista del área de recepción y pasillo de una clínica dental con diseño moderno de madera y detalles blancos.",
+      "categorySlug": "comercial-corporativo",
+      "categoryLabel": "Comercial y Corporativo",
+      "subject": "Recepción moderna con mostrador de madera y detalles lumínicos en una clínica u oficina.",
       "projectHint": "Sucursal Amerident Los Próceres"
     },
     {
@@ -700,7 +704,7 @@ const DATA = {
       "caption": "Restaurante ROLLING - HUMMUS Naco por jmlarquicasa - Arq. Josué Mallén Lizardo.",
       "location": "Naco",
       "realProjectName": "Restaurante ROLLING - HUMMUS Naco",
-      "aestheticTier": "campaign",
+      "aestheticTier": "catalog",
       "extractedFactsFromGraphic": "",
       "isQuoteOrTextGraphic": false,
       "hasBrandTypography": false,
@@ -710,17 +714,16 @@ const DATA = {
       "isCollage": false,
       "hasWatermark": false,
       "beforeAfterRole": "none",
-      "recommendedSlot": "hero",
-      "heroScore": 9,
-      "qualityReason": "Excelente toma nocturna o ambiental de diseño de interiores comercial con iluminación cálida y vegetación colgante.",
+      "recommendedSlot": "space",
+      "heroScore": 8,
+      "qualityReason": "Captura atractiva de un diseño de interiores comercial con iluminación cálida y vegetación colgante.",
       "usableAs": [
-        "hero",
         "service",
         "project"
       ],
       "categorySlug": "diseno-interiores",
       "categoryLabel": "Diseño de Interiores",
-      "subject": "Interior de restaurante con techo decorado de listones de madera, plantas colgantes y luces colgantes.",
+      "subject": "Interior de restaurante con techo de listones de madera, iluminación colgante y vegetación decorativa.",
       "projectHint": "Restaurante ROLLING - HUMMUS Naco"
     },
     {
@@ -746,15 +749,15 @@ const DATA = {
       "hasWatermark": false,
       "beforeAfterRole": "none",
       "recommendedSlot": "space",
-      "heroScore": 8,
-      "qualityReason": "Detalle limpio enfocado en el diseño de techo para terraza, excelente para mostrar acabados específicos.",
+      "heroScore": 7,
+      "qualityReason": "Plano detalle de un techo decorativo de madera con iluminación y vegetación, ideal para mostrar acabados.",
       "usableAs": [
         "service",
         "project"
       ],
       "categorySlug": "diseno-interiores",
       "categoryLabel": "Diseño de Interiores",
-      "subject": "Primer plano del techo de una terraza con celosías de madera, luces colgantes e iluminación integrada.",
+      "subject": "Primer plano del diseño de cielo raso en madera con luces colgantes y hojas artificiales.",
       "projectHint": ""
     },
     {
@@ -781,7 +784,7 @@ const DATA = {
       "beforeAfterRole": "none",
       "recommendedSlot": "hero",
       "heroScore": 9,
-      "qualityReason": "Fotografía de alta gama de una sala residencial amueblada, mostrando arte en madera y una paleta de colores sofisticada.",
+      "qualityReason": "Imagen de alta calidad que muestra un espacio residencial terminado con diseño de interiores de lujo y arte en madera.",
       "usableAs": [
         "hero",
         "service",
@@ -789,7 +792,7 @@ const DATA = {
       ],
       "categorySlug": "diseno-interiores",
       "categoryLabel": "Diseño de Interiores",
-      "subject": "Sala moderna con sofá en tono naranja mostaza, mesa de centro de vidrio y un mural de arte de madera en la pared.",
+      "subject": "Sala de estar contemporánea con sofá color naranja, mesa de centro de vidrio y mural artístico de madera iluminado.",
       "projectHint": ""
     },
     {
@@ -815,15 +818,15 @@ const DATA = {
       "hasWatermark": false,
       "beforeAfterRole": "none",
       "recommendedSlot": "space",
-      "heroScore": 8,
-      "qualityReason": "Foto detallada de un cuadro abstracto tridimensional en madera, ideal para la categoría de arte y decoración.",
+      "heroScore": 7,
+      "qualityReason": "Fotografía clara y enfocada de un cuadro abstracto tridimensional en madera instalado en una pared.",
       "usableAs": [
         "service",
         "project"
       ],
       "categorySlug": "diseno-interiores",
       "categoryLabel": "Diseño de Interiores",
-      "subject": "Cuadro abstracto texturizado hecho con bloques de madera en tonos degradados colgado en una pared blanca.",
+      "subject": "Cuadro decorativo abstracto hecho de piezas de madera en relieve con tonos degradados.",
       "projectHint": ""
     },
     {
@@ -841,7 +844,7 @@ const DATA = {
       "aestheticTier": "off_topic",
       "extractedFactsFromGraphic": "Servicios ofrecidos: Planos Arquitectónicos, Planos Estructurales, Planos Eléctricos, Planos Sanitarios, Presupuesto de Obra. Teléfono: 809-389-0799.",
       "isQuoteOrTextGraphic": true,
-      "hasBrandTypography": false,
+      "hasBrandTypography": true,
       "isConstructionOrRough": false,
       "isEventOrOffTopic": false,
       "isRawIntraoralOrSurgical": false,
@@ -850,13 +853,13 @@ const DATA = {
       "beforeAfterRole": "none",
       "recommendedSlot": "discard",
       "heroScore": 1,
-      "qualityReason": "Imagen promocional con lista de servicios y texto superpuesto sobre planos técnicos.",
+      "qualityReason": "Pieza gráfica con lista de servicios sobre planos impresos, útil para extracción de datos pero no apta como foto principal.",
       "usableAs": [
         "discard"
       ],
       "categorySlug": "grafico-texto",
       "categoryLabel": "Gráfico con Texto",
-      "subject": "Flyer informativo con lista de servicios de ingeniería y arquitectura sobre planos enrollados.",
+      "subject": "Gráfico promocional con listado de servicios de ingeniería y arquitectura sobre rollos de planos.",
       "projectHint": ""
     },
     {
@@ -883,7 +886,7 @@ const DATA = {
       "beforeAfterRole": "none",
       "recommendedSlot": "hero",
       "heroScore": 9,
-      "qualityReason": "Fotografía interior con excelente iluminación, encuadre profesional y un diseño de pared de madera con espejos integrado.",
+      "qualityReason": "Excelente fotografía de interiorismo mostrando trabajo de madera en pared con gran simetría y luz.",
       "usableAs": [
         "hero",
         "service",
@@ -891,7 +894,7 @@ const DATA = {
       ],
       "categorySlug": "diseno-interiores",
       "categoryLabel": "Diseño de Interiores",
-      "subject": "Pared decorativa de madera y espejos en un pasillo interior residencial.",
+      "subject": "Pared decorada con paneles flotantes de madera y espejos en un pasillo residencial.",
       "projectHint": ""
     },
     {
@@ -905,7 +908,7 @@ const DATA = {
       "slideIndex": 0,
       "caption": "Diseñando @jmlarquicasa @josuemallenlizardo #planos #architecture #design #diseño #building #edificio #construccion #construction",
       "location": "",
-      "realProjectName": "",
+      "realProjectName": "FASE",
       "aestheticTier": "clinical_or_raw",
       "extractedFactsFromGraphic": "",
       "isQuoteOrTextGraphic": false,
@@ -918,14 +921,14 @@ const DATA = {
       "beforeAfterRole": "none",
       "recommendedSlot": "result",
       "heroScore": 5,
-      "qualityReason": "Muestra la pantalla de una computadora con planos arquitectónicos, útil como proceso de diseño pero no apta para portada.",
+      "qualityReason": "Captura de pantalla de software de diseño arquitectónico (CAD/BIM), útil para sección de planos o proceso.",
       "usableAs": [
         "result"
       ],
       "categorySlug": "construccion-supervision",
-      "categoryLabel": "Construcción y Supervisión",
-      "subject": "Visualización de planos arquitectónicos en software de diseño digital.",
-      "projectHint": ""
+      "categoryLabel": "Planos y Arquitectura",
+      "subject": "Pantalla de computadora mostrando el plano y elevación frontal de un proyecto arquitectónico.",
+      "projectHint": "FASE"
     },
     {
       "filename": "post_11.jpg",
@@ -939,7 +942,7 @@ const DATA = {
       "caption": "Arte en Madera @jmlarquicasa @josuemallenlizardo #diseñodeinteriores #decoracion #madera #iluminaciondecorativa #sala #apartamento #penthouse #interiordesign",
       "location": "",
       "realProjectName": "",
-      "aestheticTier": "campaign",
+      "aestheticTier": "catalog",
       "extractedFactsFromGraphic": "",
       "isQuoteOrTextGraphic": false,
       "hasBrandTypography": false,
@@ -949,17 +952,16 @@ const DATA = {
       "isCollage": false,
       "hasWatermark": false,
       "beforeAfterRole": "none",
-      "recommendedSlot": "hero",
-      "heroScore": 9,
-      "qualityReason": "Primer plano detallado de un trabajo artístico en madera con iluminación integrada que resalta la textura y diseño.",
+      "recommendedSlot": "service",
+      "heroScore": 8,
+      "qualityReason": "Primer plano detallado y estético de arte mural en madera con iluminación ambiental integrada.",
       "usableAs": [
-        "hero",
         "service",
         "project"
       ],
       "categorySlug": "diseno-interiores",
-      "categoryLabel": "Diseño de Interiores",
-      "subject": "Panel de pared decorativo con arte en madera e iluminación indirecta.",
+      "categoryLabel": "Arte y Paneles en Madera",
+      "subject": "Detalle de revestimiento mural en madera con relieve tridimensional e iluminación indirecta.",
       "projectHint": ""
     },
     {
@@ -986,15 +988,15 @@ const DATA = {
       "beforeAfterRole": "none",
       "recommendedSlot": "hero",
       "heroScore": 9,
-      "qualityReason": "Toma arquitectónica impecable de un plafón moderno con iluminación perimetral oculta y luces empotradas.",
+      "qualityReason": "Fotografía impecable de plafón decorativo en sheetrock con iluminación perimetral oculta LED.",
       "usableAs": [
         "hero",
         "service",
         "project"
       ],
-      "categorySlug": "arquitectura-residencial",
-      "categoryLabel": "Arquitectura Residencial",
-      "subject": "Diseño de plafones de yeso con iluminación decorativa integrada en techo.",
+      "categorySlug": "diseno-interiores",
+      "categoryLabel": "Plafones y Cielos Rasos",
+      "subject": "Diseño moderno de plafón en yeso con múltiples niveles e iluminación indirecta.",
       "projectHint": ""
     },
     {
@@ -1009,26 +1011,25 @@ const DATA = {
       "caption": "Pintura Exterior Torre IWA. @jmlarquicasa #pintura#torre#mantenimiento#construccion # exterior#guindola#guindolas #pintores#",
       "location": "",
       "realProjectName": "Torre IWA",
-      "aestheticTier": "catalog",
+      "aestheticTier": "clinical_or_raw",
       "extractedFactsFromGraphic": "",
       "isQuoteOrTextGraphic": false,
       "hasBrandTypography": false,
-      "isConstructionOrRough": false,
+      "isConstructionOrRough": true,
       "isEventOrOffTopic": false,
-      "isRawIntraoralOrSurgical": false,
+      "isRawIntraoralOrSurgical": true,
       "isCollage": false,
       "hasWatermark": false,
       "beforeAfterRole": "none",
-      "recommendedSlot": "service",
-      "heroScore": 8,
-      "qualityReason": "Fotografía en contrapicado de la fachada exterior de un edificio de altura tras trabajos de pintura y mantenimiento.",
+      "recommendedSlot": "result",
+      "heroScore": 5,
+      "qualityReason": "Foto exterior en ángulo picado de una torre mostrando trabajos de mantenimiento o pintura.",
       "usableAs": [
-        "service",
-        "project"
+        "result"
       ],
       "categorySlug": "construccion-supervision",
-      "categoryLabel": "Construcción y Supervisión",
-      "subject": "Vista exterior en altura de la fachada terminada de un edificio.",
+      "categoryLabel": "Construcción y Mantenimiento",
+      "subject": "Vista exterior contrapicada de la fachada de un edificio residencial alto.",
       "projectHint": "Torre IWA"
     },
     {
@@ -1055,15 +1056,15 @@ const DATA = {
       "beforeAfterRole": "none",
       "recommendedSlot": "hero",
       "heroScore": 9,
-      "qualityReason": "Atractiva toma al atardecer de un área social con piscina iluminada, destacando el ambiente y paisajismo.",
+      "qualityReason": "Espectacular toma nocturna de piscina en terraza con iluminación azul e iluminación ambiental en cascada.",
       "usableAs": [
         "hero",
         "service",
         "project"
       ],
       "categorySlug": "arquitectura-residencial",
-      "categoryLabel": "Arquitectura Residencial",
-      "subject": "Piscina en terraza con iluminación nocturna y fondo de atardecer.",
+      "categoryLabel": "Áreas Sociales y Piscinas",
+      "subject": "Piscina en terraza con iluminación subacuática y cascada de muro al atardecer.",
       "projectHint": "Torre IWA"
     },
     {
@@ -1088,16 +1089,16 @@ const DATA = {
       "isCollage": false,
       "hasWatermark": false,
       "beforeAfterRole": "none",
-      "recommendedSlot": "space",
+      "recommendedSlot": "service",
       "heroScore": 8,
-      "qualityReason": "Fotografía clara de un jacuzzi instalado en el área de un penthouse con deck de madera sintética y baranda de cristal.",
+      "qualityReason": "Fotografía clara de un jacuzzi instalado con deck de madera sintética y escalones integrados en un penthouse.",
       "usableAs": [
         "service",
         "project"
       ],
-      "categorySlug": "diseno-interiores",
-      "categoryLabel": "Diseño de Interiores",
-      "subject": "Jacuzzi redondo elevado con deck de madera sintética y escalones en terraza.",
+      "categorySlug": "arquitectura-residencial",
+      "categoryLabel": "Jacuzzis y Terrazas",
+      "subject": "Jacuzzi circular revestido con deck de madera sintética y escaleras de acceso en un penthouse.",
       "projectHint": ""
     },
     {
@@ -1122,16 +1123,16 @@ const DATA = {
       "isCollage": false,
       "hasWatermark": false,
       "beforeAfterRole": "none",
-      "recommendedSlot": "space",
+      "recommendedSlot": "service",
       "heroScore": 8,
-      "qualityReason": "Muestra un trabajo terminado de revestimiento de pared en listones de madera para una terraza techada.",
+      "qualityReason": "Buena vista de terraza techada con revestimiento de listones de madera en pared.",
       "usableAs": [
         "service",
         "project"
       ],
       "categorySlug": "diseno-interiores",
-      "categoryLabel": "Diseño de Interiores",
-      "subject": "Pared revestida con listones verticales de madera en un espacio social cubierto.",
+      "categoryLabel": "Terrazas y Revestimientos",
+      "subject": "Terraza techada con pared revestida en listones verticales de madera y comedor exterior.",
       "projectHint": "Torre Analia"
     },
     {
@@ -1156,16 +1157,16 @@ const DATA = {
       "isCollage": false,
       "hasWatermark": false,
       "beforeAfterRole": "none",
-      "recommendedSlot": "hero",
-      "heroScore": 8,
-      "qualityReason": "Fotografía limpia y bien iluminada de una terraza terminada con techo aligerado y mobiliario de exterior.",
+      "recommendedSlot": "space",
+      "heroScore": 7,
+      "qualityReason": "Fotografía limpia y real de un techo aligerado para terraza terminada.",
       "usableAs": [
         "service",
         "project"
       ],
-      "categorySlug": "diseno-interiores",
-      "categoryLabel": "Diseño de Interiores",
-      "subject": "Vista general de una terraza en un penthouse con techo aligerado y columnas de concreto pintadas.",
+      "categorySlug": "arquitectura-residencial",
+      "categoryLabel": "Arquitectura Residencial",
+      "subject": "Vista exterior de una terraza techada con columnas de concreto y juego de comedor.",
       "projectHint": "Torre Analia"
     },
     {
@@ -1180,7 +1181,7 @@ const DATA = {
       "caption": "👌🏻#Exterior#arquitecturaydiseño #arte#decoracion#mural#detalle#detail#design#architecture#nature#style#contemporary@jmlarquicasa#gloriaaDios🙌🏻",
       "location": "",
       "realProjectName": "",
-      "aestheticTier": "catalog",
+      "aestheticTier": "campaign",
       "extractedFactsFromGraphic": "",
       "isQuoteOrTextGraphic": false,
       "hasBrandTypography": false,
@@ -1190,16 +1191,17 @@ const DATA = {
       "isCollage": false,
       "hasWatermark": false,
       "beforeAfterRole": "none",
-      "recommendedSlot": "service",
-      "heroScore": 7,
-      "qualityReason": "Imagen de detalle decorativo que resalta el trabajo de diseño de interiores y arte en pared.",
+      "recommendedSlot": "space",
+      "heroScore": 8,
+      "qualityReason": "Excelente toma de detalle de un mural decorativo con iluminación cálida.",
       "usableAs": [
+        "hero",
         "service",
         "project"
       ],
       "categorySlug": "diseno-interiores",
       "categoryLabel": "Diseño de Interiores",
-      "subject": "Instalación decorativa de árbol de madera con hojas metálicas iluminada con foco direccional en pared.",
+      "subject": "Mural decorativo en forma de árbol con hojas metálicas sobre pared gris iluminada.",
       "projectHint": ""
     },
     {
@@ -1216,23 +1218,23 @@ const DATA = {
       "realProjectName": "",
       "aestheticTier": "off_topic",
       "extractedFactsFromGraphic": "",
-      "isQuoteOrTextGraphic": true,
+      "isQuoteOrTextGraphic": false,
       "hasBrandTypography": true,
       "isConstructionOrRough": false,
-      "isEventOrOffTopic": false,
+      "isEventOrOffTopic": true,
       "isRawIntraoralOrSurgical": false,
       "isCollage": false,
       "hasWatermark": false,
       "beforeAfterRole": "none",
       "recommendedSlot": "discard",
-      "heroScore": 1,
-      "qualityReason": "Fotografía de la parte frontal de un vehículo con el logotipo de la marca de arquitectura.",
+      "heroScore": 2,
+      "qualityReason": "Fotografía frontal de un vehículo con el logo de la constructora.",
       "usableAs": [
         "discard"
       ],
-      "categorySlug": "grafico-texto",
-      "categoryLabel": "Gráfico con Texto",
-      "subject": "Primer plano del frente de una camioneta blanca con placa personalizada de la empresa Arquicasa.",
+      "categorySlug": "off-topic",
+      "categoryLabel": "Off-topic",
+      "subject": "Primer plano del frente de una camioneta blanca con placa de la marca Arquicasa.",
       "projectHint": ""
     },
     {
@@ -1247,26 +1249,27 @@ const DATA = {
       "caption": "#omistore#tienda#diseñointerior #jmlaquicasa#arquitecturayconstrucción #josuemallen#GloriaaDios#",
       "location": "",
       "realProjectName": "Omi Store",
-      "aestheticTier": "catalog",
+      "aestheticTier": "campaign",
       "extractedFactsFromGraphic": "",
       "isQuoteOrTextGraphic": false,
-      "hasBrandTypography": false,
+      "hasBrandTypography": true,
       "isConstructionOrRough": false,
       "isEventOrOffTopic": false,
       "isRawIntraoralOrSurgical": false,
       "isCollage": false,
       "hasWatermark": false,
       "beforeAfterRole": "none",
-      "recommendedSlot": "service",
-      "heroScore": 8,
-      "qualityReason": "Render de alta calidad que muestra el diseño interior y comercial de una tienda.",
+      "recommendedSlot": "hero",
+      "heroScore": 9,
+      "qualityReason": "Render de alta calidad o fotografía de interiorismo comercial con excelente iluminación.",
       "usableAs": [
+        "hero",
         "service",
         "project"
       ],
       "categorySlug": "comercial-corporativo",
-      "categoryLabel": "Comercial y Corporativo",
-      "subject": "Render interior de tienda comercial Omi Store con recepción, mostradores y exhibidores modernos.",
+      "categoryLabel": "Comercial / Corporativo",
+      "subject": "Vista general del diseño interior de una tienda con recepción y estanterías.",
       "projectHint": "Omi Store"
     },
     {
@@ -1291,16 +1294,16 @@ const DATA = {
       "isCollage": false,
       "hasWatermark": false,
       "beforeAfterRole": "none",
-      "recommendedSlot": "service",
+      "recommendedSlot": "space",
       "heroScore": 7,
-      "qualityReason": "Fotografía institucional que muestra un auditorio terminado y lleno durante su primer culto.",
+      "qualityReason": "Fotografía real del primer culto en el auditorio completado.",
       "usableAs": [
         "service",
         "project"
       ],
       "categorySlug": "comercial-corporativo",
-      "categoryLabel": "Comercial y Corporativo",
-      "subject": "Vista general de la congregación de pie en el auditorio IBC durante el primer servicio.",
+      "categoryLabel": "Comercial / Corporativo",
+      "subject": "Vista amplia de una congregación dentro de un auditorio moderno con escenario iluminado.",
       "projectHint": "Auditorio IBC"
     },
     {
@@ -1325,16 +1328,16 @@ const DATA = {
       "isCollage": false,
       "hasWatermark": false,
       "beforeAfterRole": "none",
-      "recommendedSlot": "service",
-      "heroScore": 7,
-      "qualityReason": "Fotografía en detalle de un elemento arquitectónico y acústico en el escenario de un templo.",
+      "recommendedSlot": "space",
+      "heroScore": 8,
+      "qualityReason": "Detalle arquitectónico de revestimiento y pantalla de proyección en auditorio.",
       "usableAs": [
         "service",
         "project"
       ],
-      "categorySlug": "comercial-corporativo",
-      "categoryLabel": "Comercial y Corporativo",
-      "subject": "Diseño de pared tridimensional de paneles de madera con pantalla de proyección integrada en escenario.",
+      "categorySlug": "diseno-interiores",
+      "categoryLabel": "Diseño de Interiores",
+      "subject": "Pared decorativa de paneles de madera texturizados con pantalla de proyección central.",
       "projectHint": "Auditorio IBC"
     },
     {
@@ -1361,13 +1364,13 @@ const DATA = {
       "beforeAfterRole": "none",
       "recommendedSlot": "result",
       "heroScore": 5,
-      "qualityReason": "Fotografía de obra gris o en proceso final de construcción de un auditorio con andamios.",
+      "qualityReason": "Fotografía de proceso de obra en el auditorio con andamios y acabados parciales.",
       "usableAs": [
         "result"
       ],
       "categorySlug": "construccion-supervision",
       "categoryLabel": "Construcción y Supervisión",
-      "subject": "Vista panorámica del área de mezzanine y escenario de auditorio durante su proceso constructivo.",
+      "subject": "Vista panorámica del área de mezzanine de un auditorio en proceso de construcción.",
       "projectHint": "Auditorio IBC"
     },
     {
@@ -1394,7 +1397,7 @@ const DATA = {
       "beforeAfterRole": "none",
       "recommendedSlot": "hero",
       "heroScore": 9,
-      "qualityReason": "Fotografía de interiores de alta gama con excelente iluminación lineal LED, pisos de mármol y carpintería fina.",
+      "qualityReason": "Fotografía impecable de pasillo corporativo con iluminación LED y acabados en madera.",
       "usableAs": [
         "hero",
         "service",
@@ -1402,7 +1405,7 @@ const DATA = {
       ],
       "categorySlug": "diseno-interiores",
       "categoryLabel": "Diseño de Interiores",
-      "subject": "Pasillo de oficinas o clínica con revestimiento de madera en pared y techo con iluminación indirecta LED.",
+      "subject": "Pasillo interior moderno con revestimiento de madera, luces LED empotradas y piso de mármol.",
       "projectHint": ""
     },
     {
@@ -1415,29 +1418,28 @@ const DATA = {
       "postCode": "DPo27w_AWtI",
       "slideIndex": 1,
       "caption": "Nuevo concepto de atención al cliente - nuevo diseño interior - sucursal Lincoln - Consultorios Amerident. Por: JML ARQUICASA. Arquitectura y Construcción.",
-      "location": "Sucursal Lincoln",
+      "location": "Lincoln",
       "realProjectName": "Consultorios Amerident",
-      "aestheticTier": "campaign",
+      "aestheticTier": "catalog",
       "extractedFactsFromGraphic": "",
       "isQuoteOrTextGraphic": false,
-      "hasBrandTypography": true,
+      "hasBrandTypography": false,
       "isConstructionOrRough": false,
       "isEventOrOffTopic": false,
       "isRawIntraoralOrSurgical": false,
       "isCollage": false,
       "hasWatermark": false,
       "beforeAfterRole": "none",
-      "recommendedSlot": "hero",
-      "heroScore": 9,
-      "qualityReason": "Render arquitectónico de interior corporativo con iluminación impecable y diseño de alta gama.",
+      "recommendedSlot": "space",
+      "heroScore": 8,
+      "qualityReason": "Render interior profesional y limpio que muestra el diseño moderno de oficinas de atención al cliente.",
       "usableAs": [
-        "hero",
         "service",
         "project"
       ],
-      "categorySlug": "comercial-corporativo",
-      "categoryLabel": "Comercial y Corporativo",
-      "subject": "Vista interior en render de consultorios odontológicos con recepción y escritorios modernos.",
+      "categorySlug": "diseno-interiores",
+      "categoryLabel": "Diseño de Interiores",
+      "subject": "Vista en perspectiva de un diseño interior moderno con escritorios blancos y detalles de madera para oficinas de atención.",
       "projectHint": "Consultorios Amerident"
     },
     {
@@ -1464,13 +1466,13 @@ const DATA = {
       "beforeAfterRole": "none",
       "recommendedSlot": "result",
       "heroScore": 5,
-      "qualityReason": "Muestra la estructura metálica y techado en proceso de construcción, útil para evidenciar obras.",
+      "qualityReason": "Fotografía de obra gris y estructura metálica de techo en proceso de construcción.",
       "usableAs": [
         "result"
       ],
       "categorySlug": "construccion-supervision",
       "categoryLabel": "Construcción y Supervisión",
-      "subject": "Vista inferior de la estructura metálica y techado de un salón multiusos en proceso de obra.",
+      "subject": "Estructura de techo metálica con tragaluces instalados sobre columnas de concreto en un salón en construcción.",
       "projectHint": "Salón Multiusos Villa Mella - Proyecto Villa Esperanza"
     },
     {
@@ -1497,13 +1499,13 @@ const DATA = {
       "beforeAfterRole": "none",
       "recommendedSlot": "result",
       "heroScore": 4,
-      "qualityReason": "Fotografía de obra en proceso con camión mezclador de concreto y bomba de bombeo.",
+      "qualityReason": "Fotografía de maquinaria pesada y camión mezclador de concreto en sitio de obra activa.",
       "usableAs": [
         "result"
       ],
       "categorySlug": "construccion-supervision",
       "categoryLabel": "Construcción y Supervisión",
-      "subject": "Camión mezclador y bomba de concreto trabajando en una obra de construcción activa.",
+      "subject": "Camión mixer de concreto Scania y bomba pluma operando en una obra de construcción.",
       "projectHint": ""
     },
     {
@@ -1530,15 +1532,15 @@ const DATA = {
       "beforeAfterRole": "none",
       "recommendedSlot": "hero",
       "heroScore": 9,
-      "qualityReason": "Render arquitectónico exterior de alta calidad que muestra fachada moderna de centro educativo.",
+      "qualityReason": "Render arquitectónico exterior de alta calidad y excelente iluminación que destaca el diseño institucional.",
       "usableAs": [
         "hero",
         "service",
         "project"
       ],
       "categorySlug": "arquitectura-residencial",
-      "categoryLabel": "Arquitectura y Edificaciones",
-      "subject": "Render exterior diurno de la fachada principal de un centro educativo comunitario.",
+      "categoryLabel": "Arquitectura Institucional",
+      "subject": "Fachada exterior de edificio educativo moderno rodeado de áreas verdes y escalinatas de acceso.",
       "projectHint": "Centro Educativo Comunitario"
     },
     {
@@ -1563,17 +1565,17 @@ const DATA = {
       "isCollage": false,
       "hasWatermark": false,
       "beforeAfterRole": "none",
-      "recommendedSlot": "hero",
+      "recommendedSlot": "space",
       "heroScore": 9,
-      "qualityReason": "Render arquitectónico de diseño moderno rodeado de naturaleza con excelente iluminación.",
+      "qualityReason": "Render arquitectónico de volumen acristalado curvo con excelente integración paisajística.",
       "usableAs": [
         "hero",
         "service",
         "project"
       ],
       "categorySlug": "arquitectura-residencial",
-      "categoryLabel": "Arquitectura y Edificaciones",
-      "subject": "Render exterior de pabellón con estructura curva de cristal y columnas circulares.",
+      "categoryLabel": "Arquitectura Institucional",
+      "subject": "Pabellón arquitectónico curvo con ventanales de vidrio de altura completa y columnas cilíndricas.",
       "projectHint": "Centro Educativo Comunitario"
     },
     {
@@ -1599,14 +1601,14 @@ const DATA = {
       "hasWatermark": false,
       "beforeAfterRole": "none",
       "recommendedSlot": "result",
-      "heroScore": 4,
-      "qualityReason": "Fotografía de obra gris mostrando losas aligeradas y bloques de concreto en construcción.",
+      "heroScore": 5,
+      "qualityReason": "Imagen de obra gris mostrando losas nervadas y muros de bloques en proceso.",
       "usableAs": [
         "result"
       ],
       "categorySlug": "construccion-supervision",
       "categoryLabel": "Construcción y Supervisión",
-      "subject": "Interior de una construcción en obra gris con techo de losa reticular y muros de bloques.",
+      "subject": "Interior de una edificación en obra gris con cielo raso reticular de viguetas y bovedillas y muros divisorios.",
       "projectHint": "Templo Iglesia Bautista Fundamental Cristiana"
     },
     {
@@ -1633,13 +1635,13 @@ const DATA = {
       "beforeAfterRole": "none",
       "recommendedSlot": "result",
       "heroScore": 4,
-      "qualityReason": "Fotografía de proceso constructivo mostrando escaleras de concreto y acopio de madera en obra.",
+      "qualityReason": "Fotografía de obra negra enfocada en elementos estructurales y acopio temporal de madera.",
       "usableAs": [
         "result"
       ],
       "categorySlug": "construccion-supervision",
       "categoryLabel": "Construcción y Supervisión",
-      "subject": "Cubo de escalera de concreto en obra gris con materiales de construcción apilados.",
+      "subject": "Escalera de concreto bruta y muros de contención en un área de acceso en construcción.",
       "projectHint": "Templo Iglesia Bautista Fundamental Cristiana"
     },
     {
@@ -1653,10 +1655,10 @@ const DATA = {
       "slideIndex": 1,
       "caption": "¿Buscas un apartamento en Evaristo? Esta es tu mejor opción. Apartamentos de 1, 2 y 3 habitaciones. Promotora y constructora con mucha experiencia en el sector de la construcción. Escríbeme 809-389-0799. Fecha de entrega Octubre 2026.",
       "location": "Evaristo Morales",
-      "realProjectName": "Apartamentos Evaristo Morales",
-      "aestheticTier": "off_topic",
-      "extractedFactsFromGraphic": "Apartamentos de 1, 2 y 3 habitaciones en Evaristo Morales.",
-      "isQuoteOrTextGraphic": true,
+      "realProjectName": "",
+      "aestheticTier": "catalog",
+      "extractedFactsFromGraphic": "",
+      "isQuoteOrTextGraphic": false,
       "hasBrandTypography": false,
       "isConstructionOrRough": false,
       "isEventOrOffTopic": false,
@@ -1664,16 +1666,17 @@ const DATA = {
       "isCollage": false,
       "hasWatermark": false,
       "beforeAfterRole": "none",
-      "recommendedSlot": "discard",
-      "heroScore": 1,
-      "qualityReason": "Render de fachada de edificio residencial con texto superior informativo del proyecto.",
+      "recommendedSlot": "hero",
+      "heroScore": 8,
+      "qualityReason": "Render de fachada de edificio residencial con una retícula moderna y diseño de balcones.",
       "usableAs": [
-        "discard"
+        "service",
+        "project"
       ],
-      "categorySlug": "grafico-texto",
-      "categoryLabel": "Gráfico con Texto",
-      "subject": "Render de fachada exterior de torre de apartamentos con balcones iluminados.",
-      "projectHint": "Apartamentos Evaristo Morales"
+      "categorySlug": "arquitectura-residencial",
+      "categoryLabel": "Arquitectura Residencial",
+      "subject": "Fachada exterior con balcones repetitivos y ventanales iluminados de un edificio residencial de altura.",
+      "projectHint": ""
     },
     {
       "filename": "post_33.jpg",
@@ -1686,11 +1689,11 @@ const DATA = {
       "slideIndex": 2,
       "caption": "¿Buscas un apartamento en Evaristo? Esta es tu mejor opción. Apartamentos de 1, 2 y 3 habitaciones. Promotora y constructora con mucha experiencia en el sector de la construcción. Escríbeme 809-389-0799. Fecha de entrega Octubre 2026.",
       "location": "Evaristo Morales",
-      "realProjectName": "Evaristo Morales",
+      "realProjectName": "",
       "aestheticTier": "campaign",
       "extractedFactsFromGraphic": "",
       "isQuoteOrTextGraphic": false,
-      "hasBrandTypography": true,
+      "hasBrandTypography": false,
       "isConstructionOrRough": false,
       "isEventOrOffTopic": false,
       "isRawIntraoralOrSurgical": false,
@@ -1699,7 +1702,7 @@ const DATA = {
       "beforeAfterRole": "none",
       "recommendedSlot": "hero",
       "heroScore": 9,
-      "qualityReason": "Render arquitectónico de alta calidad que muestra un dormitorio moderno y luminoso con acabados de lujo.",
+      "qualityReason": "Render arquitectónico de alta calidad que muestra una recámara moderna e iluminada en Evaristo Morales.",
       "usableAs": [
         "hero",
         "service",
@@ -1707,8 +1710,8 @@ const DATA = {
       ],
       "categorySlug": "arquitectura-residencial",
       "categoryLabel": "Arquitectura Residencial",
-      "subject": "Render interior de una habitación moderna con cama grande, televisión montada en pared y balcón exterior.",
-      "projectHint": "Evaristo Morales"
+      "subject": "Render interior de una recámara moderna con cama grande, televisión en pared y ventanal con vista a la ciudad.",
+      "projectHint": ""
     },
     {
       "filename": "post_34.jpg",
@@ -1734,14 +1737,14 @@ const DATA = {
       "beforeAfterRole": "none",
       "recommendedSlot": "service",
       "heroScore": 7,
-      "qualityReason": "Fotografía limpia de un panel de madera decorativo con iluminación LED integrada y pantalla empotrada.",
+      "qualityReason": "Fotografía clara de un revestimiento de pared en madera con iluminación LED integrada en un espacio clínico.",
       "usableAs": [
         "service",
         "project"
       ],
-      "categorySlug": "diseno-interiores",
-      "categoryLabel": "Diseño de Interiores",
-      "subject": "Pared revestida de madera con tiras de luz LED vertical y una pantalla de televisión empotrada en un centro de entretenimiento.",
+      "categorySlug": "comercial-corporativo",
+      "categoryLabel": "Comercial & Corporativo",
+      "subject": "Pared con paneles de madera y tiras de luz LED vertical que enmarcan una pantalla de televisión en un espacio clínico.",
       "projectHint": "Amerident clínica Naco"
     },
     {
@@ -1768,14 +1771,14 @@ const DATA = {
       "beforeAfterRole": "none",
       "recommendedSlot": "space",
       "heroScore": 7,
-      "qualityReason": "Vista ampliada de pasillo interior comercial con acabados modernos, iluminación lineal y piso de porcelanato.",
+      "qualityReason": "Fotografía interior que destaca los acabados de carpintería y iluminación arquitectónica en pasillo clínico.",
       "usableAs": [
         "service",
         "project"
       ],
       "categorySlug": "comercial-corporativo",
-      "categoryLabel": "Comercial y Corporativo",
-      "subject": "Pasillo interior de clínica con paredes revestidas en madera, iluminación lineal empotrada y puertas de cristal.",
+      "categoryLabel": "Comercial & Corporativo",
+      "subject": "Pasillo interior con revestimiento de pared de madera, iluminación lineal vertical y puerta de cristal.",
       "projectHint": "Amerident clínica Naco"
     },
     {
@@ -1801,16 +1804,16 @@ const DATA = {
       "hasWatermark": false,
       "beforeAfterRole": "none",
       "recommendedSlot": "hero",
-      "heroScore": 8,
-      "qualityReason": "Render 3D de proyecto comercial gastronómico terminado, mostrando barras, rotulación corporativa y mobiliario.",
+      "heroScore": 9,
+      "qualityReason": "Render comercial atractivo que muestra el diseño interior completo de un local gastronómico.",
       "usableAs": [
         "hero",
         "service",
         "project"
       ],
       "categorySlug": "comercial-corporativo",
-      "categoryLabel": "Comercial y Corporativo",
-      "subject": "Diseño interior en render de local comercial de comida con barras de madera, mesas y letreros iluminados de Rolling y Hummus.",
+      "categoryLabel": "Comercial & Corporativo",
+      "subject": "Render del diseño interior del local Rolling - Hummus Naco con barra, mesas y rotulación comercial.",
       "projectHint": "Local Rolling - Hummus Naco"
     }
   ],
@@ -1838,27 +1841,17 @@ const DATA = {
   },
   "blueprint": {
     "architectureMode": "multi-page",
-    "architectureReason": "Se detectaron 4 líneas de servicio reales con evidencia visual propia (Diseño Arquitectónico y Planos, Construcción y Supervisión de Obras, Diseño de Interiores y Remodelación, Promoción Inmobiliaria). Se crea una página principal editorial más 4 subpáginas dedicadas por servicio.",
+    "architectureReason": "Se detectaron 4 líneas de servicio reales con evidencia visual propia (Arquitectura y Construcción, Diseño de Interiores y Acabados, Promoción Inmobiliaria, Mantenimiento y Arte Decorativo). Se crea una página principal editorial más 4 subpáginas dedicadas por servicio.",
     "heroMode": "photo-editorial",
     "heroCandidates": [
-      {
-        "filename": "post_4.jpg",
-        "url": "/clients/jmlarquicasa/raw/post_4.jpg",
-        "heroScore": 9,
-        "width": 1440,
-        "height": 1800,
-        "subject": "Interior de restaurante con techo decorado de listones de madera, plantas colgantes y luces colgantes.",
-        "qualityReason": "Excelente toma nocturna o ambiental de diseño de interiores comercial con iluminación cálida y vegetación colgante.",
-        "categoryLabel": "Diseño de Interiores"
-      },
       {
         "filename": "post_24.jpg",
         "url": "/clients/jmlarquicasa/raw/post_24.jpg",
         "heroScore": 9,
         "width": 1320,
         "height": 1760,
-        "subject": "Pasillo de oficinas o clínica con revestimiento de madera en pared y techo con iluminación indirecta LED.",
-        "qualityReason": "Fotografía de interiores de alta gama con excelente iluminación lineal LED, pisos de mármol y carpintería fina.",
+        "subject": "Pasillo interior moderno con revestimiento de madera, luces LED empotradas y piso de mármol.",
+        "qualityReason": "Fotografía impecable de pasillo corporativo con iluminación LED y acabados en madera.",
         "categoryLabel": "Diseño de Interiores"
       },
       {
@@ -1867,9 +1860,9 @@ const DATA = {
         "heroScore": 9,
         "width": 1320,
         "height": 1459,
-        "subject": "Render exterior diurno de la fachada principal de un centro educativo comunitario.",
-        "qualityReason": "Render arquitectónico exterior de alta calidad que muestra fachada moderna de centro educativo.",
-        "categoryLabel": "Arquitectura y Edificaciones"
+        "subject": "Fachada exterior de edificio educativo moderno rodeado de áreas verdes y escalinatas de acceso.",
+        "qualityReason": "Render arquitectónico exterior de alta calidad y excelente iluminación que destaca el diseño institucional.",
+        "categoryLabel": "Arquitectura Institucional"
       },
       {
         "filename": "post_29.jpg",
@@ -1877,9 +1870,9 @@ const DATA = {
         "heroScore": 9,
         "width": 1320,
         "height": 1459,
-        "subject": "Render exterior de pabellón con estructura curva de cristal y columnas circulares.",
-        "qualityReason": "Render arquitectónico de diseño moderno rodeado de naturaleza con excelente iluminación.",
-        "categoryLabel": "Arquitectura y Edificaciones"
+        "subject": "Pabellón arquitectónico curvo con ventanales de vidrio de altura completa y columnas cilíndricas.",
+        "qualityReason": "Render arquitectónico de volumen acristalado curvo con excelente integración paisajística.",
+        "categoryLabel": "Arquitectura Institucional"
       },
       {
         "filename": "post_6.jpg",
@@ -1887,42 +1880,47 @@ const DATA = {
         "heroScore": 9,
         "width": 1440,
         "height": 1086,
-        "subject": "Sala moderna con sofá en tono naranja mostaza, mesa de centro de vidrio y un mural de arte de madera en la pared.",
-        "qualityReason": "Fotografía de alta gama de una sala residencial amueblada, mostrando arte en madera y una paleta de colores sofisticada.",
+        "subject": "Sala de estar contemporánea con sofá color naranja, mesa de centro de vidrio y mural artístico de madera iluminado.",
+        "qualityReason": "Imagen de alta calidad que muestra un espacio residencial terminado con diseño de interiores de lujo y arte en madera.",
         "categoryLabel": "Diseño de Interiores"
       },
       {
-        "filename": "post_11.jpg",
-        "url": "/clients/jmlarquicasa/raw/post_11.jpg",
+        "filename": "post_12.jpg",
+        "url": "/clients/jmlarquicasa/raw/post_12.jpg",
         "heroScore": 9,
         "width": 1440,
         "height": 1080,
-        "subject": "Panel de pared decorativo con arte en madera e iluminación indirecta.",
-        "qualityReason": "Primer plano detallado de un trabajo artístico en madera con iluminación integrada que resalta la textura y diseño.",
-        "categoryLabel": "Diseño de Interiores"
+        "subject": "Diseño moderno de plafón en yeso con múltiples niveles e iluminación indirecta.",
+        "qualityReason": "Fotografía impecable de plafón decorativo en sheetrock con iluminación perimetral oculta LED.",
+        "categoryLabel": "Plafones y Cielos Rasos"
+      },
+      {
+        "filename": "post_14.jpg",
+        "url": "/clients/jmlarquicasa/raw/post_14.jpg",
+        "heroScore": 9,
+        "width": 1440,
+        "height": 1080,
+        "subject": "Piscina en terraza con iluminación subacuática y cascada de muro al atardecer.",
+        "qualityReason": "Espectacular toma nocturna de piscina en terraza con iluminación azul e iluminación ambiental en cascada.",
+        "categoryLabel": "Áreas Sociales y Piscinas"
       }
     ],
-    "discardedPhotosCount": 4,
+    "discardedPhotosCount": 3,
     "discardedPhotos": [
       {
         "filename": "post_2.jpg",
         "url": "/clients/jmlarquicasa/raw/post_2.jpg",
-        "reason": "Es un flyer promocional tipo collage dividido entre 'Ahora' y 'Después de pintar' con textos superpuestos."
+        "reason": "Es un gráfico publicitario con texto superpuesto de antes y después de pintar, no apto como fotografía limpia."
       },
       {
         "filename": "post_8.jpg",
         "url": "/clients/jmlarquicasa/raw/post_8.jpg",
-        "reason": "Imagen promocional con lista de servicios y texto superpuesto sobre planos técnicos."
+        "reason": "Pieza gráfica con lista de servicios sobre planos impresos, útil para extracción de datos pero no apta como foto principal."
       },
       {
         "filename": "post_19.jpg",
         "url": "/clients/jmlarquicasa/raw/post_19.jpg",
-        "reason": "Fotografía de la parte frontal de un vehículo con el logotipo de la marca de arquitectura."
-      },
-      {
-        "filename": "post_32.jpg",
-        "url": "/clients/jmlarquicasa/raw/post_32.jpg",
-        "reason": "Render de fachada de edificio residencial con texto superior informativo del proyecto."
+        "reason": "Fotografía frontal de un vehículo con el logo de la constructora."
       }
     ],
     "activeSections": [
@@ -1930,7 +1928,7 @@ const DATA = {
         "id": "hero",
         "title": "Portada Editorial (Hero)",
         "included": true,
-        "why": "Usa las mejores fotografías terminadas de la marca (Top Hero: post_4.jpg, puntaje 9/10, 1440x1800px)."
+        "why": "Usa las mejores fotografías terminadas de la marca (Top Hero: post_24.jpg, puntaje 9/10, 1320x1760px)."
       },
       {
         "id": "services",
@@ -1942,7 +1940,7 @@ const DATA = {
         "id": "about",
         "title": "Manifiesto y Perfil del Estudio",
         "included": true,
-        "why": "Incluye narrativa real del estudio y 3 datos verificados de su perfil."
+        "why": "Incluye narrativa real del estudio y 2 datos verificados de su perfil."
       },
       {
         "id": "projects",
@@ -1981,23 +1979,23 @@ const DATA = {
 };
 const MEDIA = {
   "logo": "./media/logo_real.jpg",
-  "heroPanorama": "./media/post_4.jpg",
-  "heroInterior": "./media/post_11.jpg",
-  "featuredMain": "./media/post_6.jpg",
-  "darkBackdrop": "./media/post_28.jpg",
-  "livingWide": "./media/post_4.jpg",
-  "readingCorner": "./media/post_29.jpg",
-  "bedroomWide": "./media/post_11.jpg",
-  "dressingArea": "./media/post_9.jpg",
-  "bathroomDetail": "./media/post_24.jpg",
-  "kitchenDetail": "./media/post_14.jpg",
-  "extra1": "./media/post_12.jpg",
-  "studioPhoto": "./media/post_6.jpg",
+  "heroPanorama": "./media/post_6.jpg",
+  "heroInterior": "./media/post_28.jpg",
+  "featuredMain": "./media/post_29.jpg",
+  "darkBackdrop": "./media/post_9.jpg",
+  "livingWide": "./media/post_6.jpg",
+  "readingCorner": "./media/post_24.jpg",
+  "bedroomWide": "./media/post_28.jpg",
+  "dressingArea": "./media/post_14.jpg",
+  "bathroomDetail": "./media/post_36.jpg",
+  "kitchenDetail": "./media/post_12.jpg",
+  "extra1": "./media/post_33.jpg",
+  "studioPhoto": "./media/post_29.jpg",
   "heroSlides": [
-    "./media/post_3.jpg",
-    "./media/post_4.jpg",
     "./media/post_6.jpg",
-    "./media/post_9.jpg"
+    "./media/post_9.jpg",
+    "./media/post_12.jpg",
+    "./media/post_14.jpg"
   ],
   "architects": [
     "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80&fm=webp",
@@ -2005,17 +2003,17 @@ const MEDIA = {
     "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80&fm=webp"
   ],
   "cutouts": [
-    "./media/post_4.jpg",
-    "./media/post_11.jpg",
     "./media/post_6.jpg",
     "./media/post_28.jpg",
     "./media/post_29.jpg",
     "./media/post_9.jpg",
     "./media/post_24.jpg",
-    "./media/post_14.jpg"
+    "./media/post_14.jpg",
+    "./media/post_36.jpg",
+    "./media/post_12.jpg"
   ]
 };
-const DEFAULT_TEMPLATE = "arch-auren";
+const DEFAULT_TEMPLATE = "arch-collison";
 
 /* ============================================================================
    COMPONENTE GLOBAL: NAVEGACIÓN MULTI-PÁGINA CON DROPDOWN DE SERVICIOS REALES

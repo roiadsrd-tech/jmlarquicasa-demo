@@ -1,14 +1,14 @@
 :root {
-  --bg-alabaster: #F6F6F4;
-  --bg-stone: #F8F9FA;
-  --bg-charcoal: #121417;
+  --bg-alabaster: #0A0A0A;
+  --bg-stone: #141414;
+  --bg-charcoal: #090A0B;
   --bg-obsidian: #111110;
-  --text-dark: #121417;
-  --text-muted: #4E5459;
-  --text-light: #F6F7F8;
+  --text-dark: #FFFFFF;
+  --text-muted: #8E8E8E;
+  --text-light: #F6F4EF;
   --text-light-muted: #9E9C96;
-  --accent-bronze: #808080;
-  --line-light: rgba(20, 22, 25, 0.11);
+  --accent-bronze: #D48C45;
+  --line-light: rgba(245, 243, 238, 0.12);
   --line-dark: rgba(244, 243, 239, 0.12);
   --font-serif: 'Montserrat', 'Cinzel', Georgia, serif;
   --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
@@ -628,11 +628,11 @@ img {
    PLANTILLA 0 & SUBPÁGINAS MULTI-SERVICIO: ERGONÓMICA EDITORIAL
    ========================================================================== */
 :root {
-  --ergo-bg: #F6F6F4;
-  --ergo-bg-alt: #F8F9FA;
-  --ergo-text: #121417;
-  --ergo-secondary: #808080;
-  --ergo-accent: #27272A;
+  --ergo-bg: #0A0A0A;
+  --ergo-bg-alt: #141414;
+  --ergo-text: #FFFFFF;
+  --ergo-secondary: #D48C45;
+  --ergo-accent: #2A1D12;
   --ergo-transition: all 0.8s cubic-bezier(0.25, 1, 0.5, 1);
 }
 
