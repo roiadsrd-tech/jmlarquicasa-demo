@@ -1,83 +1,67 @@
 import React, { useState } from 'react';
 
 const BRAND_CONFIG = {
-  "businessName": "ARQUICASA",
-  "initial": "A",
+  "businessName": "JML ARQUICASA",
+  "initial": "J",
   "schematicType": "structural-blueprint",
   "strokeWidth": 1.5,
-  "surfaceBg": "#121417",
-  "canvasBg": "#0A0B0D",
-  "textPrimary": "#F4F5F7",
-  "textMuted": "#8F96A3",
-  "textOnAccent": "#0D0E11",
-  "borderHairline": "rgba(245, 243, 238, 0.12)",
-  "accentHex": "#C87D32",
-  "goldHex": "#D4A373",
+  "surfaceBg": "#F6F6F4",
+  "canvasBg": "#F8F9FA",
+  "textPrimary": "#121417",
+  "textMuted": "#4E5459",
+  "textOnAccent": "#FFFFFF",
+  "borderHairline": "rgba(20, 22, 25, 0.11)",
+  "accentHex": "#808080",
+  "goldHex": "#D4AF37",
   "cornerRadius": "2px",
-  "title": "Desglose Técnico Multidisciplinar",
-  "subtitle": "Del anteproyecto conceptual al presupuesto ejecutivo de obra cerrada",
+  "title": "De la Idea al Plano",
+  "subtitle": "Ingeniería de precisión en cada trazo",
   "layers": [
     {
       "id": 0,
-      "label": "Arquitectura y Construcción",
+      "label": "Diseño Arquitectónico y Planos",
       "code": "01",
-      "headline": "Arquitectura y Construcción",
-      "detail": "Obra terminada y funcional"
+      "headline": "Diseño Arquitectónico y Planos",
+      "detail": "Set completo de planos y permisos"
     },
     {
       "id": 1,
-      "label": "Diseño de Interiores",
+      "label": "Construcción y Supervisión de Obras",
       "code": "02",
-      "headline": "Diseño de Interiores",
-      "detail": "Espacio interior renovado"
+      "headline": "Construcción y Supervisión de Obras",
+      "detail": "Obra terminada bajo estándares de calidad"
     },
     {
       "id": 2,
-      "label": "Plafones e Iluminación",
+      "label": "Diseño de Interiores y Remodelación",
       "code": "03",
-      "headline": "Plafones e Iluminación",
-      "detail": "Diseño moderno de plafones en yeso con iluminación integrada en techo de sala."
+      "headline": "Diseño de Interiores y Remodelación",
+      "detail": "Espacio interior completamente amueblado y equipado"
     },
     {
       "id": 3,
-      "label": "Comercial y Corporativo",
+      "label": "Promoción Inmobiliaria",
       "code": "04",
-      "headline": "Comercial y Corporativo",
-      "detail": "Render interior de Omi Store con recepción, exhibidores y mobiliario moderno."
+      "headline": "Promoción Inmobiliaria",
+      "detail": "Inmueble escriturado y construido con estándar JML"
     }
   ],
   "annotations": [
-    {
-      "id": "plano-arq",
-      "label": "Planimetría Arquitectónica",
-      "description": "Zonificación espacial, circulaciones y distribución de plantas habitables y comerciales"
-    },
-    {
-      "id": "plano-est",
-      "label": "Cálculo Estructural",
-      "description": "Dimensionamiento de zapatas, columnas sismorresistentes y losas aligeradas"
-    },
-    {
-      "id": "plano-elec-san",
-      "label": "Sistemas MEP & Iluminación",
-      "description": "Redes hidrosanitarias, ductería eléctrica soterrada y plafones de iluminación rasante"
-    },
-    {
-      "id": "presupuesto-obra",
-      "label": "Partidas Presupuestarias APU",
-      "description": "Análisis de precios unitarios por metro cuadrado y cronograma de hitos verificados"
-    }
+    "Cálculo Estructural",
+    "Distribución Eléctrica",
+    "Optimización de Espacios",
+    "Detalle de Acabados"
   ],
   "materials": [
     "Madera",
-    "Sheetrock",
     "Estructuras metálicas",
-    "Mármol"
+    "Sheetrock",
+    "Concreto"
   ],
   "locations": [
-    "Naco",
-    "Los Próceres",
-    "Villa Mella"
+    "27 de Febrero esq. Tiradentes (Plaza Merengue)",
+    "Torre Analia",
+    "Evaristo Morales"
   ]
 };
 
